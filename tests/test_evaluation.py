@@ -66,6 +66,7 @@ class EvaluationTests(unittest.TestCase):
         backends = [Backend(**change) for change in (
             {"name": "other"}, {"revision": "source-and-dependency-v2"},
             {"cost_model": "other-model"}, {"configuration": {"shape": "other"}},
+            {"runtime": {"sage": "other"}},
         )]
         for parameters, backend in ([(p, Backend()) for p in parameters] +
                                     [(self.parameters, b) for b in backends]):

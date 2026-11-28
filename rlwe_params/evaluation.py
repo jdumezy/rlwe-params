@@ -97,8 +97,11 @@ def evaluate(parameters: Parameters, estimators: Iterable[Estimator], *,
 
         for index, estimator in enumerate(applicable):
             for name in estimator.attacks:
+                # The local cache keeps the runtime in its key, so a cached cost is reported
+                # with the runtime that computed it.
                 key = canonical([encode_parameters(parameters), estimator.name, estimator.revision,
-                                 estimator.cost_model, dict(estimator.configuration), name])
+                                 dict(getattr(estimator, "runtime", {})), estimator.cost_model,
+                                 dict(estimator.configuration), name])
                 row = None if database is None else database.execute(
                     "SELECT security_bits FROM attacks_v2 WHERE key = ?", (key,)).fetchone()
                 if row is None:
@@ -145,7 +148,8 @@ def evaluate(parameters: Parameters, estimators: Iterable[Estimator], *,
         attacks = tuple(results[index, name] for name in estimator.attacks if (index, name) in results)
         if attacks:
             estimates.append(Estimate(parameters, estimator.name, estimator.revision,
-                                      estimator.cost_model, attacks, estimator.configuration))
+                                      estimator.cost_model, attacks, estimator.configuration,
+                                      getattr(estimator, "runtime", {})))
     complete = sum(len(estimate.attacks) for estimate in estimates) == \
         sum(len(tuple(estimator.attacks)) for estimator in applicable)
     return Evaluation(tuple(estimates), tuple(unsupported), complete)

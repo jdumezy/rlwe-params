@@ -27,7 +27,8 @@ class Estimate:
 
     cost_model specifies the work metric and classical or quantum convention.
     revision is an immutable source reference, such as a commit or content hash.
-    It must identify adapter and dependency changes, including local edits.
+    It must identify adapter and estimator source changes, including local edits.
+    runtime maps the runtime components that computed the costs to their versions.
     """
 
     parameters: Parameters
@@ -36,6 +37,7 @@ class Estimate:
     cost_model: str
     attacks: Tuple[AttackEstimate, ...]
     configuration: Mapping[str, object] = field(default_factory=dict)
+    runtime: Mapping[str, str] = field(default_factory=dict)
 
     def __post_init__(self) -> None:
         if not all(isinstance(value, str) and value.strip()
@@ -48,6 +50,7 @@ class Estimate:
             raise ValueError("Attack names must be unique within an estimate.")
         object.__setattr__(self, "attacks", attacks)
         object.__setattr__(self, "configuration", dict(self.configuration))
+        object.__setattr__(self, "runtime", dict(self.runtime))
 
 
 @dataclass(frozen=True)

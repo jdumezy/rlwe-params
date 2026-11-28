@@ -116,7 +116,7 @@ def _print_estimate(result, arguments):
         print(json.dumps({
             "security_bits": str(result.security_bits), "unsupported": result.unsupported,
             "complete": result.complete,
-            "estimates": [{"estimator": e.estimator, "revision": e.revision,
+            "estimates": [{"estimator": e.estimator, "revision": e.revision, "runtime": e.runtime,
                            "cost_model": e.cost_model, "configuration": e.configuration,
                            "attacks": {a.attack: str(a.security_bits) for a in e.attacks}}
                           for e in result.estimates],

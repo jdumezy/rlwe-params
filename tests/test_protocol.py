@@ -78,7 +78,7 @@ class ProtocolTests(unittest.TestCase):
             serve(Adapter, io.StringIO("\n".join(map(json.dumps, requests)) + "\nnot json\n"), output)
         responses = [json.loads(line) for line in output.getvalue().splitlines()]
         self.assertEqual(responses[0]["result"], {
-            "name": "adapter", "revision": "r1", "cost_model": "MATZOV",
+            "name": "adapter", "revision": "r1", "runtime": {}, "cost_model": "MATZOV",
             "configuration": {"shape_model": "GSA"}, "attacks": ["first", "second"]})
         self.assertEqual([response.get("result") for response in responses[1:4]],
                          [True, "127.999999999999999999999999999999999999", "Infinity"])
@@ -104,8 +104,10 @@ class ToyBackendTests(unittest.TestCase):
         toy = ProcessEstimator("toy")
         self.assertEqual((toy.name, toy.revision, toy.cost_model, toy.attacks),
                          ("toy", "toy-1", "MATZOV", ("primal", "dual")))
+        self.assertEqual(toy.runtime, {"python": sys.version.split()[0]})
         parameters = Parameters(4096, 1 << 100, Ternary(), DiscreteGaussian("3.2"))
         result = estimate(parameters, estimators=[toy], cache=False, jobs=2)
+        self.assertEqual(result.estimates[0].runtime, toy.runtime)
         self.assertEqual(result.security_bits, Decimal("143.36"))
         self.assertEqual(result.estimates[0].attacks[1].security_bits, Decimal("148.36"))
         search = max_logq(n=4096, secret=Ternary(), error=DiscreteGaussian("3.2"), upper=256,

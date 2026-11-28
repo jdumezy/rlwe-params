@@ -44,10 +44,10 @@ class MalbAdapter:
         import scipy
 
         self._RR, self._oo = RR, oo
-        self.revision = source_revision(
-            {"malb": source, "adapter": Path(__file__)},
-            {"sage": sage_version, "scipy": scipy.__version__, "fpylll": fpylll.__version__},
-        )
+        # The revision identifies the code. The runtime can change the last digits of a cost
+        # between machines, so it is reported apart and does not force a rerun.
+        self.revision = source_revision({"malb": source, "adapter": Path(__file__)}, {})
+        self.runtime = {"sage": sage_version, "scipy": scipy.__version__, "fpylll": fpylll.__version__}
         module_name = "_rlwe_malb_" + self.revision.split(":", 1)[1]
         if module_name not in sys.modules:
             spec = importlib.util.spec_from_file_location(module_name, source / "__init__.py")

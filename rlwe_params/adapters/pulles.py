@@ -63,6 +63,7 @@ class PullesAdapter:
         _exact_support_size(self._malb._module)
         revision = source_revision({"adapter": Path(__file__)}, {})
         self.revision = f"pulles={revision}|estimator={self._malb.revision}"
+        self.runtime = self._malb.runtime
         self.cost_model = cost_model
         self.attacks = tuple(name for name in ATTACKS if name in selected)
 

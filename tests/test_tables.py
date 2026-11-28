@@ -143,6 +143,47 @@ class TableTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "other settings"):
             self.run_grid(sigma="3.19")
 
+    def test_added_backends_lower_cells_and_revised_ones_can_raise_them(self):
+        class Steep(Curve):
+            """Like Curve, cheaper on sparse secrets by a factor scale."""
+
+            name = "steep"
+
+            def __init__(self, reference, revision, log, scale):
+                super().__init__(reference, revision, log)
+                self.scale = scale
+
+            def attack(self, parameters, name):
+                cost = super().attack(parameters, name)
+                scale = self.scale if isinstance(parameters.secret, SparseTernary) else 1
+                return AttackEstimate(name, cost.security_bits * scale)
+
+        records, _, _ = self.run_grid()
+        extended, _, _ = self.run_grid(estimators=lambda reference: [
+            Curve(reference, "r1", self.log), Steep(reference, "s1", [], Decimal("0.9"))])
+        for key, record in extended.items():
+            with self.subTest(cell=key):
+                self.assertEqual(record["revisions"], {"curve": "r1", "steep": "s1"})
+                if record["secret"] == "ternary":
+                    self.assertEqual(record["logq"], records[key]["logq"])
+                    self.assertNotIn("previous", record)
+                else:
+                    self.assertEqual(record["logq"], int(Decimal("0.9") * expected(
+                        record["log_n"], 32, 1) / record["target"]))
+                    self.assertEqual(record["binding"], "steep / primal")
+                    self.assertEqual(set(record["costs"]), {f"{name} / {attack}" for name in
+                                     ("curve", "steep") for attack in ("primal", "dual")})
+                    self.assertEqual(record["previous"]["logq"], records[key]["logq"])
+        # A revision that removes the cheaper attack raises the cells back.
+        fixed, _, _ = self.run_grid(estimators=lambda reference: [
+            Curve(reference, "r1", self.log), Steep(reference, "s2", [], 1)])
+        self.assertEqual({key: record["logq"] for key, record in fixed.items()},
+                         {key: record["logq"] for key, record in records.items()})
+        self.assertEqual({key: record["previous"]["logq"] for key, record in fixed.items()
+                          if record["secret"] != "ternary"},
+                         {key: record["logq"] for key, record in extended.items()
+                          if record["secret"] != "ternary"})
+
     def test_failures_are_reported_and_retried(self):
         fail = lambda parameters: parameters.n == 8192 and isinstance(parameters.secret, Ternary)
         records, failures, events = self.run_grid(fail=fail)

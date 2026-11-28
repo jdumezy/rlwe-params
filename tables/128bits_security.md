@@ -44,7 +44,5 @@ Each cell is the largest `logq`, with `q = 2^logq` the largest attacked modulus,
 - Sparse ternary: `h` coefficients in {-1, 1}, `h // 2` of them equal to 1, the rest 0.
 - Sparse binary: `h` coefficients equal to 1, the rest 0.
 - Profile `matzov`: cost model MATZOV, shape model GSA, backends malb, tabog.
-- `TabOg/mlwe-hybrids` revision `tabog=sha256:441e93713654ab307628a5913654059efd2e22f74fb4e18c9962c6374f68de30|malb=sha256:44349ab495b40eb3f64ad3f64570de55db76133348bebc55c1ae5c2cd67974aa`.
-- `TabOg/mlwe-hybrids` revision `tabog=sha256:441e93713654ab307628a5913654059efd2e22f74fb4e18c9962c6374f68de30|malb=sha256:5931f4aefcc97da2580618512cb8b2f2569f34499506c3e3e3ded09cdd215cee`.
-- `malb/lattice-estimator` revision `sha256:780c700c4839a95a4243d676f164400fd2523bef76895b961cede79d5230fb56`.
-- `malb/lattice-estimator` revision `sha256:cf2ea8801004d69acbd9ce992df1460d5477cba76ea50c020c6aeb992b7b0343`.
+- `TabOg/mlwe-hybrids` revision `tabog=sha256:4fb6984f9b74205bb5e54a14b82384992658b852c386295eeb84a63c27894a9d|malb=sha256:3f1038a9149550174e6ed87ca1df1f7221f2367fd62490372646cc053012a6e2`.
+- `malb/lattice-estimator` revision `sha256:0f0db5cc3cb255b8ccb7e02a1e3c00e54c1da46c21165b883b6a4ca4991fb896`.

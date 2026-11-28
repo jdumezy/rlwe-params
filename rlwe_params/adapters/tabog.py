@@ -71,6 +71,7 @@ class TabOgAdapter:
                                   shape_model=shape_model)
         revision = source_revision({"tabog": source, "adapter": Path(__file__)}, {})
         self.revision = f"tabog={revision}|malb={self._malb.revision}"
+        self.runtime = self._malb.runtime
         self._rotated = _load_rotated(source, self._malb._module, self.revision)
         self.cost_model = cost_model
         self.attacks = tuple(name for name in ATTACKS if name in selected)

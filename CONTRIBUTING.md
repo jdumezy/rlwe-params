@@ -38,7 +38,7 @@ A backend answers three requests, each carrying the `options` it was configured 
 
 ```text
 {"op": "describe", "options": {...}}
-  -> {"result": {"name": ..., "revision": ..., "cost_model": ..., "configuration": {...}, "attacks": [...]}}
+  -> {"result": {"name": ..., "revision": ..., "runtime": {...}, "cost_model": ..., "configuration": {...}, "attacks": [...]}}
 {"op": "supports", "options": {...}, "parameters": {...}}
   -> {"result": true}
 {"op": "attack", "options": {...}, "parameters": {...}, "attack": "usvp"}
@@ -71,6 +71,9 @@ The adapter file is part of the backend revision, so cached results are invalida
 
 1. Write a program that speaks the protocol.
    - `revision` must change whenever the estimator or its configuration changes, for example a hash of its sources, since cached costs are keyed by it.
+     It identifies the code only, so results computed on another machine with the same revision are reused.
+   - `runtime`, optional, maps the runtime components to their versions, such as `{"sage": "10.9"}`.
+     A runtime can change the last digits of a cost between machines, so it is recorded with the results but does not force a rerun.
    - `cost_model` must use the same names as the profiles, such as `MATZOV`, so results stay comparable.
    - `options` contains `attacks` (a list, or `null` for the defaults), `cost_model`, `shape_model`, and `path` for backends with pinned sources.
 

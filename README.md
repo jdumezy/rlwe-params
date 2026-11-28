@@ -42,7 +42,7 @@ docker run --rm -v "$PWD:/work" rlwe-params estimate --log-n 16 --log-q 1475 --h
 Each cell is the largest `logq` such that every attack of the listed estimators costs at least the target at `q = 2^logq`, and the next `logq` has an attack below it.
 `--` means even the smallest searched `logq` fails, and `>=U` means the upper search bound passes.
 `err*` means an estimator failed on the cell, and `results.json` records its error.
-Each table lists its conventions and estimator revisions, and `results.json` records the binding attack and the cost of every attack at each cell's `logq`.
+Each table lists its conventions and estimator revisions and runtimes, and `results.json` records the binding attack and the cost of every attack at each cell's `logq`.
 
 Each table also comes as JSON, such as [`tables/128bits_security.json`](tables/128bits_security.json), for programs.
 See [Using the tables in a library](docs/integration.md) for its format, and how to keep a library's presets up to date.
@@ -64,6 +64,10 @@ rlwe-params search --log-n 16 --h 192 --target 128 --progress
 Generate tables.
 Cells run in parallel, start from the results of smaller ring dimensions, and are saved as they complete.
 An interrupted run resumes where it stopped.
+Rerunning into the same output reuses every cell whose backend revisions are unchanged, on any machine.
+When backends are added or revised, they run alone at the stored `logq`, and the cell is searched below it if they fail there.
+If they hold and a backend was revised or removed, every backend runs at the next `logq`, and the cell is searched above it if they all hold there.
+A cell that moves keeps its previous `logq` and costs under `previous`.
 
 ```bash
 rlwe-params table --log-n 12 13 14 15 16 17 --h 32 64 128 192 256 512 1024 2048 --ternary \
