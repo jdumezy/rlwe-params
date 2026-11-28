@@ -107,7 +107,7 @@ class TableTests(unittest.TestCase):
             "format": 1, "target": 128, "error": {"kind": "gaussian", "sigma": "3.2"},
             "samples": None, "lower": 15,
             "profile": {"name": "matzov", "cost_model": "MATZOV", "shape_model": "GSA",
-                        "backends": ["malb", "tabog"]},
+                        "backends": ["malb", "tabog", "pulles"]},
         })
         # Dense secrets first, then by ring dimension within each secret.
         self.assertEqual([(cell["secret"]["kind"], cell["log_n"]) for cell in export["cells"]],

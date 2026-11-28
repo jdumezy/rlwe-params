@@ -74,3 +74,10 @@ class TabOgEstimator(ProcessEstimator):
 
     def __init__(self, path=None, **options):
         super().__init__("tabog", path, **options)
+
+
+class PullesEstimator(ProcessEstimator):
+    """The primal Meet-LWE hybrid of ludopulles/lattice-estimator, run in Sage."""
+
+    def __init__(self, path=None, **options):
+        super().__init__("pulles", path, **options)

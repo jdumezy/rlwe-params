@@ -61,7 +61,7 @@ Other distribution types are `ternary` and `uniform`, with `lower` and `upper`.
 ## Adding an attack to an existing backend
 
 1. In [`rlwe_params/adapters/malb.py`](rlwe_params/adapters/malb.py), add its name to `ATTACKS` and its call to `_algorithms()`.
-   For TabOg, add its options to `ATTACKS` in [`tabog.py`](rlwe_params/adapters/tabog.py).
+   For TabOg, add its options to `ATTACKS` in [`tabog.py`](rlwe_params/adapters/tabog.py), and for the primal Meet-LWE backend, to `ATTACKS` in [`pulles.py`](rlwe_params/adapters/pulles.py).
 2. Add it to `DEFAULT_ATTACKS` unless it is much slower than the others and never close to binding, as for Arora-GB and BKW.
 3. Add a backend test comparing its cost with a direct call to the upstream function.
 

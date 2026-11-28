@@ -13,7 +13,7 @@ COPY --chown=sage:sage rlwe_params ./rlwe_params
 ENV RLWE_PARAMS_BACKENDS=/home/sage/backends
 RUN sage -python -m pip install --no-deps --no-build-isolation . \
     && sage -python -m rlwe_params setup \
-    && sage -python -c "from rlwe_params.estimators import MalbEstimator, TabOgEstimator; MalbEstimator(); TabOgEstimator()"
+    && sage -python -c "from rlwe_params.estimators import MalbEstimator, PullesEstimator, TabOgEstimator; MalbEstimator(); TabOgEstimator(); PullesEstimator()"
 
 WORKDIR /work
 ENTRYPOINT ["sage", "-python", "-m", "rlwe_params"]

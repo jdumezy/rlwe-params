@@ -97,6 +97,11 @@ Every estimate uses the MATZOV reduction cost model [[MATZOV22]](https://doi.org
 | ------- | ------- | ---------- |
 | [malb/lattice-estimator](https://github.com/malb/lattice-estimator) [[APS15]](https://doi.org/10.1515/jmc-2015-0016) | uSVP, BDD, BDD hybrid, BDD MitM hybrid, dual, MATZOV dual hybrid, dual MitM hybrid. Arora-GB and BKW on request. | All secrets |
 | [TabOg/mlwe-hybrids](https://github.com/TabOg/mlwe-hybrids) [[Ogi26]](https://eprint.iacr.org/2026/279) | Rotated primal hybrid, four variants | Sparse secrets, power-of-two rings |
+| [ludopulles/lattice-estimator](https://github.com/ludopulles/lattice-estimator/tree/primal-meet-hybrid-mlwe), branch `primal-meet-hybrid-mlwe` [[HKLS22]](https://eprint.iacr.org/2022/1473) | Primal Meet-LWE hybrid, on LWE and over the rotations of the ring | Sparse secrets, power-of-two rings |
+
+The primal Meet-LWE estimates, and their combination with the ring rotations, come from Ludo Pulles' fork of the lattice-estimator, pinned at a commit of a research branch that is not part of the upstream estimator.
+They use its sign-agnostic secret model, which applies to every sparse ternary secret of weight `h`.
+The adapter evaluates the size of that model's search space in Sage reals instead of a float that overflows from `h = 1024` on, which leaves every smaller weight bit for bit unchanged.
 
 To cite results, see [Citation](#citation).
 
@@ -137,6 +142,21 @@ If you use `rlwe-params` or its tables, please cite it together with the estimat
   howpublished = {Cryptology ePrint Archive, Paper 2026/279},
   year         = {2026},
   url          = {https://eprint.iacr.org/2026/279}
+}
+
+@misc{HKLS22,
+  author       = {Minki Hhan and Jiseung Kim and Changmin Lee and Yongha Son},
+  title        = {A Hybrid of Lattice-reduction and {Meet-LWE} via Near-Collision on {Babai}'s Plane},
+  howpublished = {Cryptology ePrint Archive, Paper 2022/1473},
+  year         = {2022},
+  url          = {https://eprint.iacr.org/2022/1473}
+}
+
+@misc{pulles2026estimator,
+  author       = {Ludo N. Pulles},
+  title        = {lattice-estimator, branch primal-meet-hybrid-mlwe},
+  howpublished = {\url{https://github.com/ludopulles/lattice-estimator/tree/primal-meet-hybrid-mlwe}},
+  year         = {2026}
 }
 
 @misc{MATZOV22,

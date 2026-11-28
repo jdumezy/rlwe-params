@@ -50,8 +50,9 @@ class ApiTests(unittest.TestCase):
     def test_default_selection_includes_sparse_attacks_and_does_not_hide_missing_backend(self):
         with patch("rlwe_params.estimators.ProcessEstimator", return_value=Backend()) as adapter:
             result = estimate(self.parameters, cache=False)
-            self.assertEqual(len(result.estimates), 2)
-            self.assertEqual([call.args for call in adapter.call_args_list], [("malb",), ("tabog",)])
+            self.assertEqual(len(result.estimates), 3)
+            self.assertEqual([call.args for call in adapter.call_args_list],
+                             [("malb",), ("tabog",), ("pulles",)])
             self.assertEqual({call.kwargs["cost_model"] for call in adapter.call_args_list}, {"MATZOV"})
 
         def missing(name, **options):
