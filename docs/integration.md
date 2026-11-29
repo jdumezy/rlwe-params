@@ -138,7 +138,7 @@ If the library must download the tables during its build, pin a release and its 
 For example, with CMake:
 
 ```cmake
-set(RLWE_PARAMS_TAG v0.2.0)
+set(RLWE_PARAMS_TAG v0.3.0)
 file(DOWNLOAD
   https://github.com/jdumezy/rlwe-params/releases/download/${RLWE_PARAMS_TAG}/128bits_security.json
   ${CMAKE_BINARY_DIR}/rlwe-params/128bits_security.json
