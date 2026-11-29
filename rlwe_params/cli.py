@@ -116,7 +116,7 @@ def _print_estimate(result, arguments):
         print(json.dumps({
             "security_bits": str(result.security_bits), "unsupported": result.unsupported,
             "complete": result.complete,
-            "estimates": [{"estimator": e.estimator, "revision": e.revision,
+            "estimates": [{"estimator": e.estimator, "revision": e.revision, "runtime": e.runtime,
                            "cost_model": e.cost_model, "configuration": e.configuration,
                            "attacks": {a.attack: str(a.security_bits) for a in e.attacks}}
                           for e in result.estimates],
@@ -160,8 +160,9 @@ def main(argv=None):
     table = commands.add_parser(
         "table", help="Search a grid of ring dimensions, secrets, and targets.",
         description="Write results.json and one Markdown table per target to OUTPUT. "
-                    "Completed cells are reused when rerun with the same settings.")
-    table.add_argument("--log-n", type=_positive, nargs="+", required=True)
+                    "Completed cells are reused when rerun with the same settings. "
+                    "Ring dimensions, secrets, and targets not given are those stored in OUTPUT.")
+    table.add_argument("--log-n", type=_positive, nargs="+", default=[])
     table.add_argument("--h", type=_positive, nargs="*", default=[], help="Sparse Hamming weights.")
     table.add_argument("--sparse-binary", type=_positive, nargs="*", default=[], metavar="H",
                        help="Sparse binary Hamming weights.")
@@ -169,8 +170,8 @@ def main(argv=None):
     table.add_argument("--binary", action="store_true", help="Add a secret column uniform on {0, 1}.")
     table.add_argument("--gaussian", action="store_true",
                        help="Add a discrete Gaussian secret column, with the error's sigma.")
-    table.add_argument("--target", type=_positive, nargs="+", default=[128],
-                       help="Security targets in bits. Default: 128.")
+    table.add_argument("--target", type=_positive, nargs="+", default=[],
+                       help="Security targets in bits. Default: the stored ones, or 128.")
     table.add_argument("--output", type=Path, required=True, help="Output directory.")
     _common(table)
     _search_bounds(table, "Largest allowed logq. Default: n // 16 for each row.")
@@ -197,12 +198,14 @@ def _run(parser, arguments):
             selected = selected.restrict(arguments.backend)
         cache = False if arguments.no_cache else arguments.cache or True
         if arguments.command == "table":
-            from .tables import run_table
+            from .tables import stored_axes, run_table
 
             secrets = [*arguments.h, *(f"binary-{h}" for h in arguments.sparse_binary),
                        *(label for label in ("ternary", "binary", "gaussian") if getattr(arguments, label))]
+            log_ns, stored_secrets, targets = stored_axes(arguments.output)
             _, failures = run_table(
-                log_ns=arguments.log_n, secrets=secrets, targets=arguments.target,
+                log_ns=arguments.log_n or log_ns, secrets=secrets or stored_secrets,
+                targets=arguments.target or targets or [128],
                 output=arguments.output, sigma=arguments.sigma, samples=arguments.samples,
                 profile=selected, lower=arguments.lower, upper=arguments.upper,
                 window=arguments.window, jobs=arguments.jobs, cache=cache,

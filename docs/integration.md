@@ -31,7 +31,8 @@ Each entry of `cells` has:
 - `secret`, with its `kind`:
   - `ternary` or `binary`: uniform on the integers from `min` to `max`.
   - `gaussian`: a discrete Gaussian with `sigma`.
-  - `sparse_ternary` or `sparse_binary`: exactly `h` nonzero coefficients, `ones` of them equal to 1 and `minus_ones` equal to -1.
+  - `sparse_ternary`: exactly `h` nonzero coefficients, each 1 or -1 with probability 1/2.
+  - `sparse_binary`: exactly `h` coefficients equal to 1.
 - `status` and `max_log_q`:
   - `boundary`: `max_log_q` is the largest `logq` meeting the target.
   - `at_least_upper`: `max_log_q` is the upper search bound, `upper`, which meets the target. The largest `logq` may be higher.
@@ -56,7 +57,7 @@ import json
 
 with open("128bits_security.json") as stream:
     table = json.load(stream)
-if table["format"] != 1:
+if table["format"] != 2:
     raise RuntimeError("Unsupported rlwe-params table format.")
 
 

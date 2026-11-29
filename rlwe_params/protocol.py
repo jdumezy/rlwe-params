@@ -9,7 +9,8 @@ line on stdin and writes one JSON response per line on stdout. Requests are
 
 and responses are {"result": ...} or {"error": {"kind": ..., "message": ...}},
 where kind is "unsupported", "invalid", or "failed". describe returns name,
-revision, cost_model, configuration, and attacks. supports returns a boolean.
+revision, cost_model, configuration, and attacks, and optionally runtime, a
+mapping of runtime components to versions. supports returns a boolean.
 attack returns the log2 cost as a decimal string, rounded down, or "Infinity".
 Parameters encode n and samples as integers, q as a hexadecimal string such as
 "0x10000", which avoids digit limits on very large moduli, and each distribution as
@@ -86,7 +87,8 @@ def serve(adapter, stdin=None, stdout=None) -> None:
 
     adapter(**options) provides name, revision, cost_model, configuration,
     attacks, supports(parameters), and attack(parameters, name), which returns
-    an AttackEstimate or a Decimal. Instances are reused for equal options.
+    an AttackEstimate or a Decimal, and optionally runtime. Instances are reused
+    for equal options.
     Anything the estimator prints goes to stderr.
     """
     stdin = sys.stdin if stdin is None else stdin
@@ -104,6 +106,7 @@ def serve(adapter, stdin=None, stdout=None) -> None:
                 operation = request["op"]
                 if operation == "describe":
                     result = {"name": instance.name, "revision": instance.revision,
+                              "runtime": dict(getattr(instance, "runtime", {})),
                               "cost_model": instance.cost_model,
                               "configuration": instance.configuration,
                               "attacks": list(instance.attacks)}

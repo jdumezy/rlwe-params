@@ -35,6 +35,11 @@ class ProcessEstimator:
         description = self._request("describe")
         self.name = description["name"]
         self.revision = description["revision"]
+        runtime = description.get("runtime") or {}
+        if not isinstance(runtime, dict) or not all(
+                isinstance(name, str) and isinstance(version, str) for name, version in runtime.items()):
+            raise ValueError(f"{self.name} reported a runtime that is not a map of versions.")
+        self.runtime = runtime
         self.cost_model = description["cost_model"]
         self.configuration = description["configuration"]
         self.attacks = tuple(description["attacks"])
@@ -74,3 +79,10 @@ class TabOgEstimator(ProcessEstimator):
 
     def __init__(self, path=None, **options):
         super().__init__("tabog", path, **options)
+
+
+class PullesEstimator(ProcessEstimator):
+    """The primal Meet-LWE hybrid of ludopulles/lattice-estimator, run in Sage."""
+
+    def __init__(self, path=None, **options):
+        super().__init__("pulles", path, **options)

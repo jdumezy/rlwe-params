@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from rlwe_params.estimators import MalbEstimator, TabOgEstimator
+from rlwe_params.estimators import MalbEstimator, PullesEstimator, TabOgEstimator
 from rlwe_params.installation import Backend, backend_path, install_backend
 
 
@@ -89,7 +89,7 @@ class InstallationTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, "Git failed"):
                 install_backend("malb")
             self.assertEqual(list(self.destination.iterdir()), [])
-        for adapter in (MalbEstimator, TabOgEstimator):
+        for adapter in (MalbEstimator, TabOgEstimator, PullesEstimator):
             with self.assertRaisesRegex(ValueError, "rlwe-params setup"):
                 adapter()
         self.assertEqual(list(self.destination.iterdir()), [])

@@ -1,6 +1,7 @@
 """Tables of the largest logq meeting a security target, over ring dimensions and secrets."""
 
 from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
+from dataclasses import replace
 from decimal import Decimal
 import json
 from pathlib import Path
@@ -10,8 +11,8 @@ import time
 from typing import Callable, Optional, Sequence, Union
 
 from .api import max_logq
-from .backend import EstimationError
-from .evaluation import default_jobs
+from .backend import EstimationError, UnsupportedParameters
+from .evaluation import default_jobs, evaluate
 from ._runtime import process_limit
 from .parameters import DiscreteGaussian, Parameters, SparseTernary, Ternary, Uniform
 from .profiles import profile as _profile
@@ -19,7 +20,7 @@ from .profiles import profile as _profile
 
 FORMAT = 1
 # Version of the exported JSON tables. Bump it on any change that breaks their readers.
-EXPORT_FORMAT = 1
+EXPORT_FORMAT = 2
 
 
 DENSE = ("ternary", "binary", "gaussian")
@@ -155,6 +156,9 @@ def _markdown(settings, records, log_ns, labels, target):
                                               for label in columns) + " |" for log_n in log_ns]
     revisions = sorted({(name, revision) for record in records.values()
                         if record["target"] == target for name, revision in record["revisions"].items()})
+    runtimes = sorted({(name, ", ".join(f"{part} {version}" for part, version in sorted(runtime.items())))
+                       for record in records.values() if record["target"] == target
+                       for name, runtime in record.get("runtimes", {}).items() if runtime})
     profile = settings["profile"]
     lines += [
         "",
@@ -173,14 +177,14 @@ def _markdown(settings, records, log_ns, labels, target):
             ("ternary", "`ternary`: uniform on {-1, 0, 1}."),
             ("binary", "`binary`: uniform on {0, 1}."),
             ("gaussian", f"`gaussian`: discrete Gaussian with `sigma = {settings['sigma']}`, like the error."),
-            ("sparse ternary", "Sparse ternary: `h` coefficients in {-1, 1}, `h // 2` of them equal to 1, "
-                               "the rest 0."),
+            ("sparse ternary", "Sparse ternary: `h` coefficients in {-1, 1} with random signs, the rest 0."),
             ("sparse binary", "Sparse binary: `h` coefficients equal to 1, the rest 0."),
         ) if kind in kinds),
         f"- Profile `{profile['name']}`: cost model {profile['cost_model']}, "
         f"shape model {profile['shape_model']}, backends {', '.join(profile['backends'])}.",
     ]
     lines += [f"- `{name}` revision `{revision}`." for name, revision in revisions]
+    lines += [f"- `{name}` runtime: {runtime}." for name, runtime in runtimes]
     return "\n".join(lines) + "\n"
 
 
@@ -193,7 +197,7 @@ def _export_secret(label, sigma):
     value = secret(label, sigma)
     if isinstance(value, SparseTernary):
         kind = "sparse_binary" if _sparse_binary(label) else "sparse_ternary"
-        return {"kind": kind, "h": value.h, "ones": value.positive, "minus_ones": value.negative}
+        return {"kind": kind, "h": value.h}
     if isinstance(value, DiscreteGaussian):
         return {"kind": label, "sigma": str(value.stddev)}
     if isinstance(value, Ternary):
@@ -246,6 +250,13 @@ def render_tables(output: Union[str, Path]):
     _save_tables(output, stored["settings"], stored["cells"], (), (), targets)
 
 
+def stored_axes(output: Union[str, Path]):
+    """Return the ring dimensions, secrets, and targets of the cells in output/results.json."""
+    results = Path(output) / "results.json"
+    cells = json.loads(results.read_text())["cells"].values() if results.is_file() else ()
+    return tuple(sorted({cell[axis] for cell in cells}, key=str) for axis in ("log_n", "secret", "target"))
+
+
 def run_table(*, log_ns: Sequence[int], secrets: Sequence[Union[int, str]], targets: Sequence[int],
               output: Union[str, Path], sigma="3.2", samples: Optional[int] = None,
               profile="matzov", lower: int = 15, upper: Optional[int] = None, window: int = 2,
@@ -254,7 +265,10 @@ def run_table(*, log_ns: Sequence[int], secrets: Sequence[Union[int, str]], targ
     """Search every (logn, secret, target) cell and write results.json, and Markdown and JSON tables.
 
     Completed cells are written immediately and reused when their backend
-    revisions match. A cell's guess extrapolates the same secret and target at
+    revisions match. Otherwise only the added and revised backends run at the
+    stored logq, and the cell is searched below or, after a revision, above
+    it, as the README describes. A run without one of the stored backends is
+    refused. A cell's guess extrapolates the same secret and target at
     smaller ring dimensions, which run first. Up to jobs backend processes run
     across cells. upper defaults to n // 16. estimators, if given, maps a
     reference Parameters to estimators instead of the profile's backends.
@@ -291,7 +305,12 @@ def run_table(*, log_ns: Sequence[int], secrets: Sequence[Union[int, str]], targ
     records = {}
     if results.is_file():
         stored = json.loads(results.read_text())
-        if stored.get("settings") != settings:
+        # Cells record their own backends, so added backends keep the stored cells.
+        def comparable(value):
+            return {**value, "profile": {**value.get("profile", {}), "backends": None}}
+        dropped = set(stored.get("settings", {}).get("profile", {}).get("backends", ())) - set(
+            selected.backends)
+        if dropped or comparable(stored.get("settings", {})) != comparable(settings):
             raise ValueError(f"{results} was written with other settings. Choose another output.")
         records = stored["cells"]
     factory = selected.estimators if estimators is None else estimators
@@ -311,10 +330,21 @@ def run_table(*, log_ns: Sequence[int], secrets: Sequence[Union[int, str]], targ
         with lock:
             active.extend(cell_estimators)
         revisions = {estimator.name: estimator.revision for estimator in cell_estimators}
+        runtimes = {estimator.name: dict(getattr(estimator, "runtime", {}))
+                    for estimator in cell_estimators}
         previous = records.get(key)
-        if previous is not None and previous["status"] != "error" and previous["revisions"] == revisions:
+        if previous is not None and previous["status"] == "error":
+            previous = None
+        if previous is not None and previous["revisions"] == revisions:
             return previous
+        old = {} if previous is None else previous["revisions"]
+        kept = {name for name, revision in revisions.items() if old.get(name) == revision}
+        rerun = tuple(estimator for estimator in cell_estimators if estimator.name not in kept)
+        # Added attacks can only lower a cell. A revised backend, or one that no longer
+        # applies, can also raise it.
+        rises = any(revisions.get(name) != revision for name, revision in old.items())
         counts = {"points": 0, "full": 0}
+        fresh = set(revisions)
 
         def report(point, costs, full):
             counts["points"] += 1
@@ -322,15 +352,58 @@ def run_table(*, log_ns: Sequence[int], secrets: Sequence[Union[int, str]], targ
             if progress is not None:
                 progress(key, point, costs, full)
 
+        def search(estimators, upper, guess, floor=lower):
+            result = max_logq(n=n, secret=reference.secret, error=error, samples=samples,
+                              upper=upper, target=target, lower=floor, guess=guess,
+                              window=window, estimators=estimators, cache=cache, jobs=workers,
+                              progress=report, prior=prior)
+            costs = {} if result.logq is None else result.costs[result.logq]
+            return result.logq, result.status, costs, list(result.checked_interval)
+
         started = time.monotonic()
-        if guess is not None:
-            guess = max(lower, min(cell_upper, guess))
         cell = {"log_n": log_n, "secret": label, "target": target}
         try:
-            result = max_logq(n=n, secret=reference.secret, error=error, samples=samples,
-                              upper=cell_upper, target=target, lower=lower, guess=guess,
-                              window=window, estimators=cell_estimators, cache=cache, jobs=workers,
-                              progress=report, prior=prior)
+            if previous is None or (previous["logq"] is None and rises):
+                if guess is not None:
+                    guess = max(lower, min(cell_upper, guess))
+                logq, status, costs, checked = search(cell_estimators, cell_upper, guess)
+            elif previous["logq"] is None:
+                logq, status, costs, checked = None, previous["status"], {}, previous["checked_interval"]
+                fresh = set()
+            else:
+                # The kept backends hold at the previous logq. The rerun ones are evaluated there,
+                # and the cell is searched below with every backend if they fail.
+                logq, status, checked = previous["logq"], previous["status"], previous["checked_interval"]
+                costs = {attack: Decimal(bits) for attack, bits in previous["costs"].items()
+                         if attack.split(" / ")[0] in kept}
+                fresh = {estimator.name for estimator in rerun}
+                try:
+                    point = evaluate(replace(reference, q=1 << logq), rerun, cache=cache,
+                                     jobs=workers, target=target) if rerun else None
+                except UnsupportedParameters:
+                    point = None
+                if point is not None:
+                    measured = {f"{estimate.estimator} / {attack.attack}": attack.security_bits
+                                for estimate in point.estimates for attack in estimate.attacks}
+                    report(logq, measured, True)
+                    costs.update(measured)
+                if point is not None and (not point.complete or point.security_bits < target):
+                    cell["previous"] = {"logq": logq, "costs": previous["costs"]}
+                    if logq == lower:
+                        logq, status, costs, checked = None, "lower_bound_unsafe", {}, [lower, lower]
+                    else:
+                        logq, status, costs, checked = search(cell_estimators, logq - 1, logq - 1)
+                        fresh = set(revisions)
+                        if status == "upper_bound":
+                            status = "boundary"
+                elif rises and logq < cell_upper:
+                    # The previous attack below the target above logq may be gone, so every
+                    # backend is evaluated above it, and the cell rises if they all hold there.
+                    above = search(cell_estimators, cell_upper, logq + 1, floor=logq + 1)
+                    if above[1] != "lower_bound_unsafe":
+                        cell["previous"] = {"logq": logq, "costs": previous["costs"]}
+                        logq, status, costs, checked = above
+                        fresh = set(revisions)
         except EstimationError as exc:
             if stop.is_set():
                 raise
@@ -338,14 +411,19 @@ def run_table(*, log_ns: Sequence[int], secrets: Sequence[Union[int, str]], targ
             cell.update(logq=None, status="error", error=str(exc), security_bits=None,
                         binding=None, costs={}, checked_interval=[])
         else:
-            costs = {} if result.logq is None else result.costs[result.logq]
             cell.update(
-                logq=result.logq, status=result.status,
-                security_bits=None if result.logq is None else str(result.security_bits),
+                logq=logq, status=status,
+                security_bits=str(min(costs.values())) if costs else None,
                 binding=min(costs, key=costs.get) if costs else None,
                 costs={attack: str(bits) for attack, bits in costs.items()},
-                checked_interval=list(result.checked_interval))
-        return {**cell, "upper": cell_upper, "revisions": revisions,
+                checked_interval=checked)
+        if previous is not None:
+            # Each runtime is the one that produced the backend's costs in the cell.
+            runtimes = {name: runtimes[name] if name in fresh or name not in previous.get("runtimes", {})
+                        else previous["runtimes"][name] for name in revisions}
+            counts = {name: previous.get(field, 0) + counts[name]
+                      for name, field in (("points", "evaluations"), ("full", "full_evaluations"))}
+        return {**cell, "upper": cell_upper, "revisions": revisions, "runtimes": runtimes,
                 "evaluations": counts["points"], "full_evaluations": counts["full"],
                 "seconds": round(time.monotonic() - started, 1)}
 

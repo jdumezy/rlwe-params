@@ -47,6 +47,13 @@ BACKENDS = {
         source="PrimalHybrid/lwe_rot_primal.py",
         applies=_sparse_power_of_two,
     ),
+    "pulles": Backend(
+        ("{sage}", "-m", "rlwe_params.adapters.pulles"),
+        url="https://github.com/ludopulles/lattice-estimator.git",
+        revision="f966e5f70356a19660e6d40383f123b6e3f64fa7",
+        source="estimator/lwe_primal_meet.py",
+        applies=_sparse_power_of_two,
+    ),
 }
 
 

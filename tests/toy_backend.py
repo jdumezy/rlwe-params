@@ -11,8 +11,9 @@ import sys
 
 def answer(request):
     if request["op"] == "describe":
-        return {"name": "toy", "revision": "toy-1", "cost_model": request["options"]["cost_model"],
-                "configuration": {}, "attacks": ["primal", "dual"]}
+        return {"name": "toy", "revision": "toy-1", "runtime": {"python": sys.version.split()[0]},
+                "cost_model": request["options"]["cost_model"], "configuration": {},
+                "attacks": ["primal", "dual"]}
     parameters = request["parameters"]
     if parameters["secret"]["type"] == "uniform":
         raise LookupError("unsupported")

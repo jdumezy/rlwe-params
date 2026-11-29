@@ -14,6 +14,7 @@ from rlwe_params import (
     render_tables, run_table,
 )
 from rlwe_params.cli import main
+from rlwe_params.profiles import profile
 from rlwe_params.tables import _prior, secret
 
 
@@ -104,17 +105,17 @@ class TableTests(unittest.TestCase):
         self.assertTrue((self.output / "192bits_security.md").is_file())
         export = self.export(128)
         self.assertEqual({key: value for key, value in export.items() if key != "cells"}, {
-            "format": 1, "target": 128, "error": {"kind": "gaussian", "sigma": "3.2"},
+            "format": 2, "target": 128, "error": {"kind": "gaussian", "sigma": "3.2"},
             "samples": None, "lower": 15,
             "profile": {"name": "matzov", "cost_model": "MATZOV", "shape_model": "GSA",
-                        "backends": ["malb", "tabog"]},
+                        "backends": ["malb", "tabog", "pulles"]},
         })
         # Dense secrets first, then by ring dimension within each secret.
         self.assertEqual([(cell["secret"]["kind"], cell["log_n"]) for cell in export["cells"]],
                          [(kind, log_n) for kind in ("ternary", "sparse_ternary") for log_n in (12, 13, 14)])
         record = records["13:32:128"]
         self.assertEqual(export["cells"][4], {
-            "log_n": 13, "secret": {"kind": "sparse_ternary", "h": 32, "ones": 16, "minus_ones": 16},
+            "log_n": 13, "secret": {"kind": "sparse_ternary", "h": 32},
             "status": "boundary", "max_log_q": expected(13, 32, 128), "upper": 512,
             "security_bits": record["security_bits"], "binding_attack": "curve / primal",
             "revisions": {"curve": "r1"},
@@ -142,6 +143,49 @@ class TableTests(unittest.TestCase):
         self.assertEqual({record["revisions"]["curve"] for record in changed.values()}, {"r2"})
         with self.assertRaisesRegex(ValueError, "other settings"):
             self.run_grid(sigma="3.19")
+        with self.assertRaisesRegex(ValueError, "other settings"):
+            self.run_grid(profile=profile("matzov").restrict(["malb"]))
+
+    def test_added_backends_lower_cells_and_revised_ones_can_raise_them(self):
+        class Steep(Curve):
+            """Like Curve, cheaper on sparse secrets by a factor scale."""
+
+            name = "steep"
+
+            def __init__(self, reference, revision, log, scale):
+                super().__init__(reference, revision, log)
+                self.scale = scale
+
+            def attack(self, parameters, name):
+                cost = super().attack(parameters, name)
+                scale = self.scale if isinstance(parameters.secret, SparseTernary) else 1
+                return AttackEstimate(name, cost.security_bits * scale)
+
+        records, _, _ = self.run_grid()
+        extended, _, _ = self.run_grid(estimators=lambda reference: [
+            Curve(reference, "r1", self.log), Steep(reference, "s1", [], Decimal("0.9"))])
+        for key, record in extended.items():
+            with self.subTest(cell=key):
+                self.assertEqual(record["revisions"], {"curve": "r1", "steep": "s1"})
+                if record["secret"] == "ternary":
+                    self.assertEqual(record["logq"], records[key]["logq"])
+                    self.assertNotIn("previous", record)
+                else:
+                    self.assertEqual(record["logq"], int(Decimal("0.9") * expected(
+                        record["log_n"], 32, 1) / record["target"]))
+                    self.assertEqual(record["binding"], "steep / primal")
+                    self.assertEqual(set(record["costs"]), {f"{name} / {attack}" for name in
+                                     ("curve", "steep") for attack in ("primal", "dual")})
+                    self.assertEqual(record["previous"]["logq"], records[key]["logq"])
+        # A revision that removes the cheaper attack raises the cells back.
+        fixed, _, _ = self.run_grid(estimators=lambda reference: [
+            Curve(reference, "r1", self.log), Steep(reference, "s2", [], 1)])
+        self.assertEqual({key: record["logq"] for key, record in fixed.items()},
+                         {key: record["logq"] for key, record in records.items()})
+        self.assertEqual({key: record["previous"]["logq"] for key, record in fixed.items()
+                          if record["secret"] != "ternary"},
+                         {key: record["logq"] for key, record in extended.items()
+                          if record["secret"] != "ternary"})
 
     def test_failures_are_reported_and_retried(self):
         fail = lambda parameters: parameters.n == 8192 and isinstance(parameters.secret, Ternary)
@@ -210,8 +254,8 @@ class TableTests(unittest.TestCase):
         self.assertEqual(secrets, [
             {"kind": "ternary", "min": -1, "max": 1}, {"kind": "binary", "min": 0, "max": 1},
             {"kind": "gaussian", "sigma": "3.2"},
-            {"kind": "sparse_ternary", "h": 32, "ones": 16, "minus_ones": 16},
-            {"kind": "sparse_binary", "h": 64, "ones": 64, "minus_ones": 0},
+            {"kind": "sparse_ternary", "h": 32},
+            {"kind": "sparse_binary", "h": 64},
         ])
 
     def test_interruption_abandons_running_cells_and_starts_no_more(self):
@@ -267,6 +311,16 @@ class TableTests(unittest.TestCase):
                          ([12, 13], [32, 64, "binary-64", "ternary", "binary", "gaussian"], [128, 192]))
         self.assertEqual((options["sigma"], options["jobs"], options["cache"]), ("3.2", 2, False))
         self.assertEqual(options["profile"].backends, ("malb",))
+        self.output.mkdir(parents=True, exist_ok=True)
+        (self.output / "results.json").write_text(json.dumps({"cells": {
+            "13:binary-64:192": {"log_n": 13, "secret": "binary-64", "target": 192},
+            "12:32:192": {"log_n": 12, "secret": 32, "target": 192}}}))
+        with patch("rlwe_params.tables.run_table", return_value=({}, {})) as call, \
+                redirect_stdout(io.StringIO()):
+            main(["table", "--output", str(self.output), "--ternary"])
+        options = call.call_args.kwargs
+        self.assertEqual((sorted(options["log_ns"]), options["secrets"], options["targets"]),
+                         ([12, 13], ["ternary"], [192]))
         with patch("rlwe_params.tables.run_table", return_value=({}, {"12:32:128": RuntimeError("x")})):
             with redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()) as errors, \
                     self.assertRaises(SystemExit) as failure:
