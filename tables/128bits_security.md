@@ -15,23 +15,23 @@ Sparse ternary secrets with Hamming weight `h`:
 
 | logn \ h | 32 | 64 | 128 | 192 | 256 | 512 | 1024 | 2048 |
 | -------- | --: | --: | --: | --: | --: | --: | --: | --: |
-| 12 | 19 | 57 | 85 | 96 | 100 | 104 | 105 | 106 |
-| 13 | 37 | 112 | 167 | 186 | 196 | 208 | 211 | 213 |
-| 14 | 77 | 227 | 332 | 367 | 387 | 415 | 424 | 428 |
-| 15 | 162 | 464 | 665 | 737 | 771 | 826 | 851 | 861 |
-| 16 | 342 | 954 | 1345 | 1475 | 1545 | 1651 | 1707 | 1730 |
-| 17 | 744 | 1963 | 2721 | 2982 | 3101 | 3315 | 3423 | 3480 |
+| 12 | 17 | 51 | 79 | 89 | 95 | 103 | 105 | 106 |
+| 13 | 31 | 100 | 157 | 177 | 187 | 204 | 211 | 213 |
+| 14 | 62 | 202 | 314 | 353 | 375 | 407 | 423 | 428 |
+| 15 | 128 | 416 | 635 | 712 | 753 | 816 | 850 | 860 |
+| 16 | 265 | 853 | 1284 | 1436 | 1519 | 1645 | 1707 | 1729 |
+| 17 | 555 | 1740 | 2601 | 2909 | 3070 | 3310 | 3422 | 3480 |
 
 Sparse binary secrets with Hamming weight `h`:
 
 | logn \ h | 32 | 64 | 128 | 192 | 256 | 512 | 1024 | 2048 |
 | -------- | --: | --: | --: | --: | --: | --: | --: | --: |
-| 12 | err\* | 53 | 82 | 93 | 99 | 103 | 105 | 105 |
-| 13 | 31 | 106 | 161 | 182 | 193 | 206 | 212 | 213 |
-| 14 | 67 | 216 | 323 | 361 | 381 | 413 | 423 | 427 |
-| 15 | 146 | 446 | 653 | 726 | 761 | 821 | 849 | 860 |
-| 16 | 321 | 923 | 1323 | 1460 | 1529 | 1643 | 1702 | 1728 |
-| 17 | err\* | 1909 | 2683 | 2956 | 3081 | 3304 | 3414 | 3477 |
+| 12 | err\* | 49 | 77 | 88 | 93 | 102 | 105 | 105 |
+| 13 | 28 | 97 | 154 | 174 | 185 | 202 | 211 | 213 |
+| 14 | 58 | 198 | 309 | 350 | 371 | 405 | 422 | 427 |
+| 15 | 124 | 405 | 626 | 708 | 748 | 813 | 848 | 859 |
+| 16 | 261 | 841 | 1272 | 1432 | 1510 | 1640 | 1702 | 1728 |
+| 17 | 547 | 1726 | 2584 | 2902 | 3052 | 3300 | 3412 | 3475 |
 
 Each cell is the largest `logq`, with `q = 2^logq` the largest attacked modulus, such that every attack of the estimators below costs at least 128 bits at that `logq`, and the next `logq` has an attack below 128 bits. Integer `logq` from 15 to the upper bound were searched. `--`: the lower bound already fails. `>=U`: the upper bound `U` meets the target. Empty: not computed.
 
@@ -41,8 +41,12 @@ Each cell is the largest `logq`, with `q = 2^logq` the largest attacked modulus,
 - `ternary`: uniform on {-1, 0, 1}.
 - `binary`: uniform on {0, 1}.
 - `gaussian`: discrete Gaussian with `sigma = 3.2`, like the error.
-- Sparse ternary: `h` coefficients in {-1, 1}, `h // 2` of them equal to 1, the rest 0.
+- Sparse ternary: `h` coefficients in {-1, 1} with random signs, the rest 0.
 - Sparse binary: `h` coefficients equal to 1, the rest 0.
-- Profile `matzov`: cost model MATZOV, shape model GSA, backends malb, tabog.
-- `TabOg/mlwe-hybrids` revision `tabog=sha256:4fb6984f9b74205bb5e54a14b82384992658b852c386295eeb84a63c27894a9d|malb=sha256:3f1038a9149550174e6ed87ca1df1f7221f2367fd62490372646cc053012a6e2`.
-- `malb/lattice-estimator` revision `sha256:0f0db5cc3cb255b8ccb7e02a1e3c00e54c1da46c21165b883b6a4ca4991fb896`.
+- Profile `matzov`: cost model MATZOV, shape model GSA, backends malb, tabog, pulles.
+- `TabOg/mlwe-hybrids` revision `tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a`.
+- `ludopulles/lattice-estimator` revision `pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856`.
+- `malb/lattice-estimator` revision `sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044`.
+- `TabOg/mlwe-hybrids` runtime: fpylll 0.6.4, sage 10.10, scipy 1.18.1.
+- `ludopulles/lattice-estimator` runtime: fpylll 0.6.4, sage 10.10, scipy 1.18.1.
+- `malb/lattice-estimator` runtime: fpylll 0.6.4, sage 10.10, scipy 1.18.1.
