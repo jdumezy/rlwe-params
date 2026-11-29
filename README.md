@@ -66,7 +66,8 @@ Cells run in parallel, start from the results of smaller ring dimensions, and ar
 An interrupted run resumes where it stopped.
 Rerunning into the same output reuses every cell whose backend revisions are unchanged, on any machine.
 When backends are added or revised, they run alone at the stored `logq`, and the cell is searched below it if they fail there.
-If they hold and a backend was revised or removed, every backend runs at the next `logq`, and the cell is searched above it if they all hold there.
+If they hold and a backend was revised or no longer applies to the cell, every backend runs at the next `logq`, and the cell is searched above it if they all hold there.
+A run without one of the stored backends is refused.
 A cell that moves keeps its previous `logq` and costs under `previous`.
 
 ```bash
@@ -113,7 +114,9 @@ Every estimate uses the MATZOV reduction cost model [[MATZOV22]](https://doi.org
 The primal Meet-LWE estimates, and their combination with the ring rotations, come from Ludo Pulles' fork of the lattice-estimator, pinned at a commit of a research branch that is not part of the upstream estimator.
 The adapter evaluates the size of that model's search space in Sage reals instead of a float that overflows from `h = 1024` on, which leaves every smaller weight bit for bit unchanged.
 The adapters minimize the fork's and TabOg's cost models exactly instead of with their local searches, and report the backend's own value at the minimum.
-Meet-LWE on sparse binary secrets uses binary representation counts added by the adapter.
+Over the ring rotations, when the success probability is below `5e-10`, the backend's double precision is not reliable and the model's value is reported instead.
+Meet-LWE on sparse binary secrets uses binary representation counts added by the adapter, and reports the model's value.
+These counts need the MATZOV cost model, the GSA shape, unlimited samples, and a Gaussian error, as in every table, and sparse binary secrets have no Meet-LWE estimate otherwise.
 
 To cite results, see [Citation](#citation).
 

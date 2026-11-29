@@ -65,7 +65,9 @@ class PullesAdapter:
         revision = source_revision({"adapter": Path(__file__),
                                     "exact": Path(__file__).with_name("_exact.py")}, {})
         self.revision = f"pulles={revision}|estimator={self._malb.revision}"
-        self.runtime = self._malb.runtime
+        import numpy
+
+        self.runtime = {**self._malb.runtime, "numpy": numpy.__version__}
         self.cost_model = cost_model
         self.attacks = tuple(name for name in ATTACKS if name in selected)
 
@@ -140,6 +142,12 @@ class PullesAdapter:
             return False
         secret = parameters.secret
         if not isinstance(secret, SparseTernary) or secret.h == 0:
+            return False
+        # Outside the exact model the fork would count a binary secret as ternary.
+        from ._exact import covers
+
+        if (secret.positive == 0 or secret.negative == 0) and covers(
+                parameters, self.cost_model, self._malb._shape_name) is None:
             return False
         native = self._native(parameters, ring=False).normalize()
         return isinstance(native.Xs, self._malb._module.ND.SparseTernary)

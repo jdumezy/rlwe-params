@@ -44,8 +44,8 @@ Each cell is the largest `logq`, with `q = 2^logq` the largest attacked modulus,
 - Sparse ternary: `h` coefficients in {-1, 1} with random signs, the rest 0.
 - Sparse binary: `h` coefficients equal to 1, the rest 0.
 - Profile `matzov`: cost model MATZOV, shape model GSA, backends malb, tabog, pulles.
-- `TabOg/mlwe-hybrids` revision `tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a`.
-- `ludopulles/lattice-estimator` revision `pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856`.
+- `TabOg/mlwe-hybrids` revision `tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a`.
+- `ludopulles/lattice-estimator` revision `pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856`.
 - `malb/lattice-estimator` revision `sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044`.
 - `TabOg/mlwe-hybrids` runtime: fpylll 0.6.4, sage 10.10, scipy 1.18.1.
 - `ludopulles/lattice-estimator` runtime: fpylll 0.6.4, sage 10.10, scipy 1.18.1.

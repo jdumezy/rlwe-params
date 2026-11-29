@@ -14,6 +14,7 @@ from rlwe_params import (
     render_tables, run_table,
 )
 from rlwe_params.cli import main
+from rlwe_params.profiles import profile
 from rlwe_params.tables import _prior, secret
 
 
@@ -104,7 +105,7 @@ class TableTests(unittest.TestCase):
         self.assertTrue((self.output / "192bits_security.md").is_file())
         export = self.export(128)
         self.assertEqual({key: value for key, value in export.items() if key != "cells"}, {
-            "format": 1, "target": 128, "error": {"kind": "gaussian", "sigma": "3.2"},
+            "format": 2, "target": 128, "error": {"kind": "gaussian", "sigma": "3.2"},
             "samples": None, "lower": 15,
             "profile": {"name": "matzov", "cost_model": "MATZOV", "shape_model": "GSA",
                         "backends": ["malb", "tabog", "pulles"]},
@@ -114,7 +115,7 @@ class TableTests(unittest.TestCase):
                          [(kind, log_n) for kind in ("ternary", "sparse_ternary") for log_n in (12, 13, 14)])
         record = records["13:32:128"]
         self.assertEqual(export["cells"][4], {
-            "log_n": 13, "secret": {"kind": "sparse_ternary", "h": 32, "ones": 16, "minus_ones": 16},
+            "log_n": 13, "secret": {"kind": "sparse_ternary", "h": 32},
             "status": "boundary", "max_log_q": expected(13, 32, 128), "upper": 512,
             "security_bits": record["security_bits"], "binding_attack": "curve / primal",
             "revisions": {"curve": "r1"},
@@ -142,6 +143,8 @@ class TableTests(unittest.TestCase):
         self.assertEqual({record["revisions"]["curve"] for record in changed.values()}, {"r2"})
         with self.assertRaisesRegex(ValueError, "other settings"):
             self.run_grid(sigma="3.19")
+        with self.assertRaisesRegex(ValueError, "other settings"):
+            self.run_grid(profile=profile("matzov").restrict(["malb"]))
 
     def test_added_backends_lower_cells_and_revised_ones_can_raise_them(self):
         class Steep(Curve):
@@ -251,8 +254,8 @@ class TableTests(unittest.TestCase):
         self.assertEqual(secrets, [
             {"kind": "ternary", "min": -1, "max": 1}, {"kind": "binary", "min": 0, "max": 1},
             {"kind": "gaussian", "sigma": "3.2"},
-            {"kind": "sparse_ternary", "h": 32, "ones": 16, "minus_ones": 16},
-            {"kind": "sparse_binary", "h": 64, "ones": 64, "minus_ones": 0},
+            {"kind": "sparse_ternary", "h": 32},
+            {"kind": "sparse_binary", "h": 64},
         ])
 
     def test_interruption_abandons_running_cells_and_starts_no_more(self):

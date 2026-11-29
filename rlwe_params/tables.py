@@ -20,7 +20,7 @@ from .profiles import profile as _profile
 
 FORMAT = 1
 # Version of the exported JSON tables. Bump it on any change that breaks their readers.
-EXPORT_FORMAT = 1
+EXPORT_FORMAT = 2
 
 
 DENSE = ("ternary", "binary", "gaussian")
@@ -197,7 +197,7 @@ def _export_secret(label, sigma):
     value = secret(label, sigma)
     if isinstance(value, SparseTernary):
         kind = "sparse_binary" if _sparse_binary(label) else "sparse_ternary"
-        return {"kind": kind, "h": value.h, "ones": value.positive, "minus_ones": value.negative}
+        return {"kind": kind, "h": value.h}
     if isinstance(value, DiscreteGaussian):
         return {"kind": label, "sigma": str(value.stddev)}
     if isinstance(value, Ternary):
@@ -266,8 +266,9 @@ def run_table(*, log_ns: Sequence[int], secrets: Sequence[Union[int, str]], targ
 
     Completed cells are written immediately and reused when their backend
     revisions match. Otherwise only the added and revised backends run at the
-    stored logq, and the cell is searched below or, after a revision or a
-    removal, above it, as the README describes. A cell's guess extrapolates the same secret and target at
+    stored logq, and the cell is searched below or, after a revision, above
+    it, as the README describes. A run without one of the stored backends is
+    refused. A cell's guess extrapolates the same secret and target at
     smaller ring dimensions, which run first. Up to jobs backend processes run
     across cells. upper defaults to n // 16. estimators, if given, maps a
     reference Parameters to estimators instead of the profile's backends.
@@ -304,10 +305,12 @@ def run_table(*, log_ns: Sequence[int], secrets: Sequence[Union[int, str]], targ
     records = {}
     if results.is_file():
         stored = json.loads(results.read_text())
-        # Cells record their own backends, so another backend list keeps the stored cells.
+        # Cells record their own backends, so added backends keep the stored cells.
         def comparable(value):
             return {**value, "profile": {**value.get("profile", {}), "backends": None}}
-        if comparable(stored.get("settings", {})) != comparable(settings):
+        dropped = set(stored.get("settings", {}).get("profile", {}).get("backends", ())) - set(
+            selected.backends)
+        if dropped or comparable(stored.get("settings", {})) != comparable(settings):
             raise ValueError(f"{results} was written with other settings. Choose another output.")
         records = stored["cells"]
     factory = selected.estimators if estimators is None else estimators
@@ -337,7 +340,8 @@ def run_table(*, log_ns: Sequence[int], secrets: Sequence[Union[int, str]], targ
         old = {} if previous is None else previous["revisions"]
         kept = {name for name, revision in revisions.items() if old.get(name) == revision}
         rerun = tuple(estimator for estimator in cell_estimators if estimator.name not in kept)
-        # Added attacks can only lower a cell. A revised or removed backend can also raise it.
+        # Added attacks can only lower a cell. A revised backend, or one that no longer
+        # applies, can also raise it.
         rises = any(revisions.get(name) != revision for name, revision in old.items())
         counts = {"points": 0, "full": 0}
         fresh = set(revisions)

@@ -1,5 +1,5 @@
 {
-  "format": 1,
+  "format": 2,
   "target": 128,
   "error": {
     "kind": "gaussian",
@@ -304,9 +304,7 @@
       "log_n": 12,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 32,
-        "ones": 16,
-        "minus_ones": 16
+        "h": 32
       },
       "status": "boundary",
       "max_log_q": 17,
@@ -315,17 +313,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 13,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 32,
-        "ones": 16,
-        "minus_ones": 16
+        "h": 32
       },
       "status": "boundary",
       "max_log_q": 31,
@@ -334,17 +330,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 14,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 32,
-        "ones": 16,
-        "minus_ones": 16
+        "h": 32
       },
       "status": "boundary",
       "max_log_q": 62,
@@ -353,17 +347,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 15,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 32,
-        "ones": 16,
-        "minus_ones": 16
+        "h": 32
       },
       "status": "boundary",
       "max_log_q": 128,
@@ -372,17 +364,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 16,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 32,
-        "ones": 16,
-        "minus_ones": 16
+        "h": 32
       },
       "status": "boundary",
       "max_log_q": 265,
@@ -391,17 +381,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 17,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 32,
-        "ones": 16,
-        "minus_ones": 16
+        "h": 32
       },
       "status": "boundary",
       "max_log_q": 555,
@@ -410,17 +398,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 12,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 64,
-        "ones": 32,
-        "minus_ones": 32
+        "h": 64
       },
       "status": "boundary",
       "max_log_q": 51,
@@ -429,17 +415,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 13,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 64,
-        "ones": 32,
-        "minus_ones": 32
+        "h": 64
       },
       "status": "boundary",
       "max_log_q": 100,
@@ -448,17 +432,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 14,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 64,
-        "ones": 32,
-        "minus_ones": 32
+        "h": 64
       },
       "status": "boundary",
       "max_log_q": 202,
@@ -467,17 +449,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 15,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 64,
-        "ones": 32,
-        "minus_ones": 32
+        "h": 64
       },
       "status": "boundary",
       "max_log_q": 416,
@@ -486,17 +466,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 16,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 64,
-        "ones": 32,
-        "minus_ones": 32
+        "h": 64
       },
       "status": "boundary",
       "max_log_q": 853,
@@ -505,17 +483,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 17,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 64,
-        "ones": 32,
-        "minus_ones": 32
+        "h": 64
       },
       "status": "boundary",
       "max_log_q": 1740,
@@ -524,17 +500,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 12,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 128,
-        "ones": 64,
-        "minus_ones": 64
+        "h": 128
       },
       "status": "boundary",
       "max_log_q": 79,
@@ -543,17 +517,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 13,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 128,
-        "ones": 64,
-        "minus_ones": 64
+        "h": 128
       },
       "status": "boundary",
       "max_log_q": 157,
@@ -562,17 +534,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 14,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 128,
-        "ones": 64,
-        "minus_ones": 64
+        "h": 128
       },
       "status": "boundary",
       "max_log_q": 314,
@@ -581,17 +551,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 15,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 128,
-        "ones": 64,
-        "minus_ones": 64
+        "h": 128
       },
       "status": "boundary",
       "max_log_q": 635,
@@ -600,17 +568,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 16,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 128,
-        "ones": 64,
-        "minus_ones": 64
+        "h": 128
       },
       "status": "boundary",
       "max_log_q": 1284,
@@ -619,17 +585,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 17,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 128,
-        "ones": 64,
-        "minus_ones": 64
+        "h": 128
       },
       "status": "boundary",
       "max_log_q": 2601,
@@ -638,17 +602,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 12,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 192,
-        "ones": 96,
-        "minus_ones": 96
+        "h": 192
       },
       "status": "boundary",
       "max_log_q": 89,
@@ -657,17 +619,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 13,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 192,
-        "ones": 96,
-        "minus_ones": 96
+        "h": 192
       },
       "status": "boundary",
       "max_log_q": 177,
@@ -676,17 +636,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 14,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 192,
-        "ones": 96,
-        "minus_ones": 96
+        "h": 192
       },
       "status": "boundary",
       "max_log_q": 353,
@@ -695,17 +653,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 15,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 192,
-        "ones": 96,
-        "minus_ones": 96
+        "h": 192
       },
       "status": "boundary",
       "max_log_q": 712,
@@ -714,17 +670,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 16,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 192,
-        "ones": 96,
-        "minus_ones": 96
+        "h": 192
       },
       "status": "boundary",
       "max_log_q": 1436,
@@ -733,17 +687,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 17,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 192,
-        "ones": 96,
-        "minus_ones": 96
+        "h": 192
       },
       "status": "boundary",
       "max_log_q": 2909,
@@ -752,17 +704,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 12,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 256,
-        "ones": 128,
-        "minus_ones": 128
+        "h": 256
       },
       "status": "boundary",
       "max_log_q": 95,
@@ -771,17 +721,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 13,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 256,
-        "ones": 128,
-        "minus_ones": 128
+        "h": 256
       },
       "status": "boundary",
       "max_log_q": 187,
@@ -790,17 +738,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 14,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 256,
-        "ones": 128,
-        "minus_ones": 128
+        "h": 256
       },
       "status": "boundary",
       "max_log_q": 375,
@@ -809,17 +755,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 15,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 256,
-        "ones": 128,
-        "minus_ones": 128
+        "h": 256
       },
       "status": "boundary",
       "max_log_q": 753,
@@ -828,17 +772,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 16,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 256,
-        "ones": 128,
-        "minus_ones": 128
+        "h": 256
       },
       "status": "boundary",
       "max_log_q": 1519,
@@ -847,17 +789,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 17,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 256,
-        "ones": 128,
-        "minus_ones": 128
+        "h": 256
       },
       "status": "boundary",
       "max_log_q": 3070,
@@ -866,17 +806,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 12,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 512,
-        "ones": 256,
-        "minus_ones": 256
+        "h": 512
       },
       "status": "boundary",
       "max_log_q": 103,
@@ -885,17 +823,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 13,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 512,
-        "ones": 256,
-        "minus_ones": 256
+        "h": 512
       },
       "status": "boundary",
       "max_log_q": 204,
@@ -904,17 +840,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 14,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 512,
-        "ones": 256,
-        "minus_ones": 256
+        "h": 512
       },
       "status": "boundary",
       "max_log_q": 407,
@@ -923,17 +857,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 15,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 512,
-        "ones": 256,
-        "minus_ones": 256
+        "h": 512
       },
       "status": "boundary",
       "max_log_q": 816,
@@ -942,17 +874,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 16,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 512,
-        "ones": 256,
-        "minus_ones": 256
+        "h": 512
       },
       "status": "boundary",
       "max_log_q": 1645,
@@ -961,17 +891,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 17,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 512,
-        "ones": 256,
-        "minus_ones": 256
+        "h": 512
       },
       "status": "boundary",
       "max_log_q": 3310,
@@ -980,17 +908,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 12,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 1024,
-        "ones": 512,
-        "minus_ones": 512
+        "h": 1024
       },
       "status": "boundary",
       "max_log_q": 105,
@@ -999,17 +925,15 @@
       "binding_attack": "malb/lattice-estimator / dual_hybrid",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 13,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 1024,
-        "ones": 512,
-        "minus_ones": 512
+        "h": 1024
       },
       "status": "boundary",
       "max_log_q": 211,
@@ -1018,17 +942,15 @@
       "binding_attack": "TabOg/mlwe-hybrids / primal-projected-cvp",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 14,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 1024,
-        "ones": 512,
-        "minus_ones": 512
+        "h": 1024
       },
       "status": "boundary",
       "max_log_q": 423,
@@ -1037,17 +959,15 @@
       "binding_attack": "TabOg/mlwe-hybrids / primal-projected-cvp",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 15,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 1024,
-        "ones": 512,
-        "minus_ones": 512
+        "h": 1024
       },
       "status": "boundary",
       "max_log_q": 850,
@@ -1056,17 +976,15 @@
       "binding_attack": "TabOg/mlwe-hybrids / primal-projected-cvp",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 16,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 1024,
-        "ones": 512,
-        "minus_ones": 512
+        "h": 1024
       },
       "status": "boundary",
       "max_log_q": 1707,
@@ -1075,17 +993,15 @@
       "binding_attack": "TabOg/mlwe-hybrids / primal-mitm-square-root",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 17,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 1024,
-        "ones": 512,
-        "minus_ones": 512
+        "h": 1024
       },
       "status": "boundary",
       "max_log_q": 3422,
@@ -1094,17 +1010,15 @@
       "binding_attack": "TabOg/mlwe-hybrids / primal-mitm-square-root",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 12,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 2048,
-        "ones": 1024,
-        "minus_ones": 1024
+        "h": 2048
       },
       "status": "boundary",
       "max_log_q": 106,
@@ -1113,17 +1027,15 @@
       "binding_attack": "malb/lattice-estimator / bdd",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 13,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 2048,
-        "ones": 1024,
-        "minus_ones": 1024
+        "h": 2048
       },
       "status": "boundary",
       "max_log_q": 213,
@@ -1132,17 +1044,15 @@
       "binding_attack": "TabOg/mlwe-hybrids / primal-projected-cvp",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 14,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 2048,
-        "ones": 1024,
-        "minus_ones": 1024
+        "h": 2048
       },
       "status": "boundary",
       "max_log_q": 428,
@@ -1151,17 +1061,15 @@
       "binding_attack": "TabOg/mlwe-hybrids / primal-projected-cvp",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 15,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 2048,
-        "ones": 1024,
-        "minus_ones": 1024
+        "h": 2048
       },
       "status": "boundary",
       "max_log_q": 860,
@@ -1170,17 +1078,15 @@
       "binding_attack": "TabOg/mlwe-hybrids / primal-projected-cvp",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 16,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 2048,
-        "ones": 1024,
-        "minus_ones": 1024
+        "h": 2048
       },
       "status": "boundary",
       "max_log_q": 1729,
@@ -1189,17 +1095,15 @@
       "binding_attack": "TabOg/mlwe-hybrids / primal-without-mitm",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 17,
       "secret": {
         "kind": "sparse_ternary",
-        "h": 2048,
-        "ones": 1024,
-        "minus_ones": 1024
+        "h": 2048
       },
       "status": "boundary",
       "max_log_q": 3480,
@@ -1208,17 +1112,15 @@
       "binding_attack": "TabOg/mlwe-hybrids / primal-mitm-square-root",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 12,
       "secret": {
         "kind": "sparse_binary",
-        "h": 32,
-        "ones": 32,
-        "minus_ones": 0
+        "h": 32
       },
       "status": "error",
       "max_log_q": null,
@@ -1228,17 +1130,15 @@
       "error": "malb attack bdd failed: Incorrect bounds 4096 > 1778.",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 13,
       "secret": {
         "kind": "sparse_binary",
-        "h": 32,
-        "ones": 32,
-        "minus_ones": 0
+        "h": 32
       },
       "status": "boundary",
       "max_log_q": 28,
@@ -1247,17 +1147,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 14,
       "secret": {
         "kind": "sparse_binary",
-        "h": 32,
-        "ones": 32,
-        "minus_ones": 0
+        "h": 32
       },
       "status": "boundary",
       "max_log_q": 58,
@@ -1266,17 +1164,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 15,
       "secret": {
         "kind": "sparse_binary",
-        "h": 32,
-        "ones": 32,
-        "minus_ones": 0
+        "h": 32
       },
       "status": "boundary",
       "max_log_q": 124,
@@ -1285,17 +1181,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 16,
       "secret": {
         "kind": "sparse_binary",
-        "h": 32,
-        "ones": 32,
-        "minus_ones": 0
+        "h": 32
       },
       "status": "boundary",
       "max_log_q": 261,
@@ -1304,17 +1198,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 17,
       "secret": {
         "kind": "sparse_binary",
-        "h": 32,
-        "ones": 32,
-        "minus_ones": 0
+        "h": 32
       },
       "status": "boundary",
       "max_log_q": 547,
@@ -1323,17 +1215,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 12,
       "secret": {
         "kind": "sparse_binary",
-        "h": 64,
-        "ones": 64,
-        "minus_ones": 0
+        "h": 64
       },
       "status": "boundary",
       "max_log_q": 49,
@@ -1342,17 +1232,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 13,
       "secret": {
         "kind": "sparse_binary",
-        "h": 64,
-        "ones": 64,
-        "minus_ones": 0
+        "h": 64
       },
       "status": "boundary",
       "max_log_q": 97,
@@ -1361,17 +1249,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 14,
       "secret": {
         "kind": "sparse_binary",
-        "h": 64,
-        "ones": 64,
-        "minus_ones": 0
+        "h": 64
       },
       "status": "boundary",
       "max_log_q": 198,
@@ -1380,17 +1266,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 15,
       "secret": {
         "kind": "sparse_binary",
-        "h": 64,
-        "ones": 64,
-        "minus_ones": 0
+        "h": 64
       },
       "status": "boundary",
       "max_log_q": 405,
@@ -1399,17 +1283,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 16,
       "secret": {
         "kind": "sparse_binary",
-        "h": 64,
-        "ones": 64,
-        "minus_ones": 0
+        "h": 64
       },
       "status": "boundary",
       "max_log_q": 841,
@@ -1418,17 +1300,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 17,
       "secret": {
         "kind": "sparse_binary",
-        "h": 64,
-        "ones": 64,
-        "minus_ones": 0
+        "h": 64
       },
       "status": "boundary",
       "max_log_q": 1726,
@@ -1437,17 +1317,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 12,
       "secret": {
         "kind": "sparse_binary",
-        "h": 128,
-        "ones": 128,
-        "minus_ones": 0
+        "h": 128
       },
       "status": "boundary",
       "max_log_q": 77,
@@ -1456,17 +1334,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 13,
       "secret": {
         "kind": "sparse_binary",
-        "h": 128,
-        "ones": 128,
-        "minus_ones": 0
+        "h": 128
       },
       "status": "boundary",
       "max_log_q": 154,
@@ -1475,17 +1351,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 14,
       "secret": {
         "kind": "sparse_binary",
-        "h": 128,
-        "ones": 128,
-        "minus_ones": 0
+        "h": 128
       },
       "status": "boundary",
       "max_log_q": 309,
@@ -1494,17 +1368,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 15,
       "secret": {
         "kind": "sparse_binary",
-        "h": 128,
-        "ones": 128,
-        "minus_ones": 0
+        "h": 128
       },
       "status": "boundary",
       "max_log_q": 626,
@@ -1513,17 +1385,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 16,
       "secret": {
         "kind": "sparse_binary",
-        "h": 128,
-        "ones": 128,
-        "minus_ones": 0
+        "h": 128
       },
       "status": "boundary",
       "max_log_q": 1272,
@@ -1532,17 +1402,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 17,
       "secret": {
         "kind": "sparse_binary",
-        "h": 128,
-        "ones": 128,
-        "minus_ones": 0
+        "h": 128
       },
       "status": "boundary",
       "max_log_q": 2584,
@@ -1551,17 +1419,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 12,
       "secret": {
         "kind": "sparse_binary",
-        "h": 192,
-        "ones": 192,
-        "minus_ones": 0
+        "h": 192
       },
       "status": "boundary",
       "max_log_q": 88,
@@ -1570,17 +1436,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 13,
       "secret": {
         "kind": "sparse_binary",
-        "h": 192,
-        "ones": 192,
-        "minus_ones": 0
+        "h": 192
       },
       "status": "boundary",
       "max_log_q": 174,
@@ -1589,17 +1453,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 14,
       "secret": {
         "kind": "sparse_binary",
-        "h": 192,
-        "ones": 192,
-        "minus_ones": 0
+        "h": 192
       },
       "status": "boundary",
       "max_log_q": 350,
@@ -1608,17 +1470,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 15,
       "secret": {
         "kind": "sparse_binary",
-        "h": 192,
-        "ones": 192,
-        "minus_ones": 0
+        "h": 192
       },
       "status": "boundary",
       "max_log_q": 708,
@@ -1627,17 +1487,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 16,
       "secret": {
         "kind": "sparse_binary",
-        "h": 192,
-        "ones": 192,
-        "minus_ones": 0
+        "h": 192
       },
       "status": "boundary",
       "max_log_q": 1432,
@@ -1646,17 +1504,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 17,
       "secret": {
         "kind": "sparse_binary",
-        "h": 192,
-        "ones": 192,
-        "minus_ones": 0
+        "h": 192
       },
       "status": "boundary",
       "max_log_q": 2902,
@@ -1665,17 +1521,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 12,
       "secret": {
         "kind": "sparse_binary",
-        "h": 256,
-        "ones": 256,
-        "minus_ones": 0
+        "h": 256
       },
       "status": "boundary",
       "max_log_q": 93,
@@ -1684,17 +1538,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 13,
       "secret": {
         "kind": "sparse_binary",
-        "h": 256,
-        "ones": 256,
-        "minus_ones": 0
+        "h": 256
       },
       "status": "boundary",
       "max_log_q": 185,
@@ -1703,17 +1555,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 14,
       "secret": {
         "kind": "sparse_binary",
-        "h": 256,
-        "ones": 256,
-        "minus_ones": 0
+        "h": 256
       },
       "status": "boundary",
       "max_log_q": 371,
@@ -1722,17 +1572,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 15,
       "secret": {
         "kind": "sparse_binary",
-        "h": 256,
-        "ones": 256,
-        "minus_ones": 0
+        "h": 256
       },
       "status": "boundary",
       "max_log_q": 748,
@@ -1741,17 +1589,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 16,
       "secret": {
         "kind": "sparse_binary",
-        "h": 256,
-        "ones": 256,
-        "minus_ones": 0
+        "h": 256
       },
       "status": "boundary",
       "max_log_q": 1510,
@@ -1760,17 +1606,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 17,
       "secret": {
         "kind": "sparse_binary",
-        "h": 256,
-        "ones": 256,
-        "minus_ones": 0
+        "h": 256
       },
       "status": "boundary",
       "max_log_q": 3052,
@@ -1779,17 +1623,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 12,
       "secret": {
         "kind": "sparse_binary",
-        "h": 512,
-        "ones": 512,
-        "minus_ones": 0
+        "h": 512
       },
       "status": "boundary",
       "max_log_q": 102,
@@ -1798,17 +1640,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 13,
       "secret": {
         "kind": "sparse_binary",
-        "h": 512,
-        "ones": 512,
-        "minus_ones": 0
+        "h": 512
       },
       "status": "boundary",
       "max_log_q": 202,
@@ -1817,17 +1657,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 14,
       "secret": {
         "kind": "sparse_binary",
-        "h": 512,
-        "ones": 512,
-        "minus_ones": 0
+        "h": 512
       },
       "status": "boundary",
       "max_log_q": 405,
@@ -1836,17 +1674,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 15,
       "secret": {
         "kind": "sparse_binary",
-        "h": 512,
-        "ones": 512,
-        "minus_ones": 0
+        "h": 512
       },
       "status": "boundary",
       "max_log_q": 813,
@@ -1855,17 +1691,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 16,
       "secret": {
         "kind": "sparse_binary",
-        "h": 512,
-        "ones": 512,
-        "minus_ones": 0
+        "h": 512
       },
       "status": "boundary",
       "max_log_q": 1640,
@@ -1874,17 +1708,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 17,
       "secret": {
         "kind": "sparse_binary",
-        "h": 512,
-        "ones": 512,
-        "minus_ones": 0
+        "h": 512
       },
       "status": "boundary",
       "max_log_q": 3300,
@@ -1893,17 +1725,15 @@
       "binding_attack": "TabOg/mlwe-hybrids / primal-mitm-square-root",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 12,
       "secret": {
         "kind": "sparse_binary",
-        "h": 1024,
-        "ones": 1024,
-        "minus_ones": 0
+        "h": 1024
       },
       "status": "boundary",
       "max_log_q": 105,
@@ -1912,17 +1742,15 @@
       "binding_attack": "malb/lattice-estimator / dual_hybrid",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 13,
       "secret": {
         "kind": "sparse_binary",
-        "h": 1024,
-        "ones": 1024,
-        "minus_ones": 0
+        "h": 1024
       },
       "status": "boundary",
       "max_log_q": 211,
@@ -1931,17 +1759,15 @@
       "binding_attack": "TabOg/mlwe-hybrids / primal-projected-cvp",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 14,
       "secret": {
         "kind": "sparse_binary",
-        "h": 1024,
-        "ones": 1024,
-        "minus_ones": 0
+        "h": 1024
       },
       "status": "boundary",
       "max_log_q": 422,
@@ -1950,17 +1776,15 @@
       "binding_attack": "TabOg/mlwe-hybrids / primal-projected-cvp",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 15,
       "secret": {
         "kind": "sparse_binary",
-        "h": 1024,
-        "ones": 1024,
-        "minus_ones": 0
+        "h": 1024
       },
       "status": "boundary",
       "max_log_q": 848,
@@ -1969,17 +1793,15 @@
       "binding_attack": "ludopulles/lattice-estimator / rotated-primal-meet",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 16,
       "secret": {
         "kind": "sparse_binary",
-        "h": 1024,
-        "ones": 1024,
-        "minus_ones": 0
+        "h": 1024
       },
       "status": "boundary",
       "max_log_q": 1702,
@@ -1988,17 +1810,15 @@
       "binding_attack": "TabOg/mlwe-hybrids / primal-mitm-square-root",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 17,
       "secret": {
         "kind": "sparse_binary",
-        "h": 1024,
-        "ones": 1024,
-        "minus_ones": 0
+        "h": 1024
       },
       "status": "boundary",
       "max_log_q": 3412,
@@ -2007,17 +1827,15 @@
       "binding_attack": "TabOg/mlwe-hybrids / primal-mitm-square-root",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 12,
       "secret": {
         "kind": "sparse_binary",
-        "h": 2048,
-        "ones": 2048,
-        "minus_ones": 0
+        "h": 2048
       },
       "status": "boundary",
       "max_log_q": 105,
@@ -2026,17 +1844,15 @@
       "binding_attack": "malb/lattice-estimator / dual_hybrid",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 13,
       "secret": {
         "kind": "sparse_binary",
-        "h": 2048,
-        "ones": 2048,
-        "minus_ones": 0
+        "h": 2048
       },
       "status": "boundary",
       "max_log_q": 213,
@@ -2045,17 +1861,15 @@
       "binding_attack": "malb/lattice-estimator / bdd",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 14,
       "secret": {
         "kind": "sparse_binary",
-        "h": 2048,
-        "ones": 2048,
-        "minus_ones": 0
+        "h": 2048
       },
       "status": "boundary",
       "max_log_q": 427,
@@ -2064,17 +1878,15 @@
       "binding_attack": "TabOg/mlwe-hybrids / primal-projected-cvp",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 15,
       "secret": {
         "kind": "sparse_binary",
-        "h": 2048,
-        "ones": 2048,
-        "minus_ones": 0
+        "h": 2048
       },
       "status": "boundary",
       "max_log_q": 859,
@@ -2083,17 +1895,15 @@
       "binding_attack": "TabOg/mlwe-hybrids / primal-projected-cvp",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 16,
       "secret": {
         "kind": "sparse_binary",
-        "h": 2048,
-        "ones": 2048,
-        "minus_ones": 0
+        "h": 2048
       },
       "status": "boundary",
       "max_log_q": 1728,
@@ -2102,17 +1912,15 @@
       "binding_attack": "TabOg/mlwe-hybrids / primal-projected-cvp",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     },
     {
       "log_n": 17,
       "secret": {
         "kind": "sparse_binary",
-        "h": 2048,
-        "ones": 2048,
-        "minus_ones": 0
+        "h": 2048
       },
       "status": "boundary",
       "max_log_q": 3475,
@@ -2121,8 +1929,8 @@
       "binding_attack": "TabOg/mlwe-hybrids / primal-mitm-square-root",
       "revisions": {
         "malb/lattice-estimator": "sha256:2df7ad970868a9e71de69679c5c934f49a2dbfa20b16953a1684c31d3fb67044",
-        "TabOg/mlwe-hybrids": "tabog=sha256:d8f8b24c796320fd0193e39024bb4501b2fddf9ce50986cd5889ac91bfeadf68|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
-        "ludopulles/lattice-estimator": "pulles=sha256:8f25b28f9b3d23764bf93a4240a4eac9a69e8e15731ff9c720e1e472cba3aea4|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
+        "TabOg/mlwe-hybrids": "tabog=sha256:9cd953980e7397cae15859b2c6848da6b72c19708f953701d995291036a153ed|malb=sha256:cad00a3d86ec62732a7c71c67cfbb88bf24847937986eb50bdeb4ee391eb671a",
+        "ludopulles/lattice-estimator": "pulles=sha256:b79603978aa0da2bfe604d095bd0995b97c50ef4a67335968f4b3086e151e445|estimator=sha256:141682b2d9a8419c86b0380af7505b47063278b122e7305e2b51106cd8d54856"
       }
     }
   ]
