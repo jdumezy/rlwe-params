@@ -250,6 +250,13 @@ def render_tables(output: Union[str, Path]):
     _save_tables(output, stored["settings"], stored["cells"], (), (), targets)
 
 
+def stored_axes(output: Union[str, Path]):
+    """Return the ring dimensions, secrets, and targets of the cells in output/results.json."""
+    results = Path(output) / "results.json"
+    cells = json.loads(results.read_text())["cells"].values() if results.is_file() else ()
+    return tuple(sorted({cell[axis] for cell in cells}, key=str) for axis in ("log_n", "secret", "target"))
+
+
 def run_table(*, log_ns: Sequence[int], secrets: Sequence[Union[int, str]], targets: Sequence[int],
               output: Union[str, Path], sigma="3.2", samples: Optional[int] = None,
               profile="matzov", lower: int = 15, upper: Optional[int] = None, window: int = 2,

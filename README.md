@@ -74,6 +74,12 @@ rlwe-params table --log-n 12 13 14 15 16 17 --h 32 64 128 192 256 512 1024 2048 
   --target 128 192 256 --jobs 32 --output tables/ --progress
 ```
 
+Ring dimensions, secrets, and targets that are not given are those already stored in the output, so the tables of this repository are regenerated with the following.
+
+```bash
+rlwe-params table --output tables --progress
+```
+
 The same is available from Python.
 
 ```python

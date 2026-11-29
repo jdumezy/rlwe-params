@@ -308,6 +308,16 @@ class TableTests(unittest.TestCase):
                          ([12, 13], [32, 64, "binary-64", "ternary", "binary", "gaussian"], [128, 192]))
         self.assertEqual((options["sigma"], options["jobs"], options["cache"]), ("3.2", 2, False))
         self.assertEqual(options["profile"].backends, ("malb",))
+        self.output.mkdir(parents=True, exist_ok=True)
+        (self.output / "results.json").write_text(json.dumps({"cells": {
+            "13:binary-64:192": {"log_n": 13, "secret": "binary-64", "target": 192},
+            "12:32:192": {"log_n": 12, "secret": 32, "target": 192}}}))
+        with patch("rlwe_params.tables.run_table", return_value=({}, {})) as call, \
+                redirect_stdout(io.StringIO()):
+            main(["table", "--output", str(self.output), "--ternary"])
+        options = call.call_args.kwargs
+        self.assertEqual((sorted(options["log_ns"]), options["secrets"], options["targets"]),
+                         ([12, 13], ["ternary"], [192]))
         with patch("rlwe_params.tables.run_table", return_value=({}, {"12:32:128": RuntimeError("x")})):
             with redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()) as errors, \
                     self.assertRaises(SystemExit) as failure:
