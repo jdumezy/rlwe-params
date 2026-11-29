@@ -87,7 +87,8 @@ print(max_logq(n=2**16, secret=secret, error=error, upper=4096, target=128).logq
 Conventions:
 
 - `q` is the largest modulus an attacker sees, such as `QP` when key-switching keys are public.
-- A sparse ternary secret of weight `h` (`--h`) has `h // 2` nonzero coefficients equal to 1 and the rest equal to -1.
+- A sparse ternary secret of weight `h` (`--h`) has `h` nonzero coefficients with uniform random signs.
+  Every attack counts sign patterns without using a balance, except malb's sparse dual hybrid, which counts balanced secrets and is slightly conservative.
   A sparse binary secret (`--sparse-binary`) has `h` coefficients equal to 1.
   Other secrets are `--ternary` and `--binary`, uniform on {-1, 0, 1} and {0, 1}, and `--gaussian`.
 - The error is a discrete Gaussian with `sigma = 3.2` by default, and the number of samples is unlimited by default.
@@ -104,8 +105,9 @@ Every estimate uses the MATZOV reduction cost model [[MATZOV22]](https://doi.org
 | [ludopulles/lattice-estimator](https://github.com/ludopulles/lattice-estimator/tree/primal-meet-hybrid-mlwe), branch `primal-meet-hybrid-mlwe` [[HKLS22]](https://eprint.iacr.org/2022/1473) | Primal Meet-LWE hybrid, on LWE and over the rotations of the ring | Sparse secrets, power-of-two rings |
 
 The primal Meet-LWE estimates, and their combination with the ring rotations, come from Ludo Pulles' fork of the lattice-estimator, pinned at a commit of a research branch that is not part of the upstream estimator.
-They use its sign-agnostic secret model, which applies to every sparse ternary secret of weight `h`.
 The adapter evaluates the size of that model's search space in Sage reals instead of a float that overflows from `h = 1024` on, which leaves every smaller weight bit for bit unchanged.
+The adapters minimize the fork's and TabOg's cost models exactly instead of with their local searches, and report the backend's own value at the minimum.
+Meet-LWE on sparse binary secrets uses binary representation counts added by the adapter.
 
 To cite results, see [Citation](#citation).
 

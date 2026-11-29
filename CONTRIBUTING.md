@@ -73,7 +73,7 @@ The adapter file is part of the backend revision, so cached results are invalida
    - `revision` must change whenever the estimator or its configuration changes, for example a hash of its sources, since cached costs are keyed by it.
      It identifies the code only, so results computed on another machine with the same revision are reused.
    - `runtime`, optional, maps the runtime components to their versions, such as `{"sage": "10.9"}`.
-     A runtime can change the last digits of a cost between machines, so it is recorded with the results but does not force a rerun.
+     A runtime can change a cost between machines. It is recorded with the results and does not force a rerun.
    - `cost_model` must use the same names as the profiles, such as `MATZOV`, so results stay comparable.
    - `options` contains `attacks` (a list, or `null` for the defaults), `cost_model`, `shape_model`, and `path` for backends with pinned sources.
 

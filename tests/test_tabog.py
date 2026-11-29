@@ -1,4 +1,6 @@
+from decimal import Decimal
 import importlib.util
+from math import inf, log2
 import os
 from pathlib import Path
 import shutil
@@ -32,7 +34,7 @@ class TabOgTests(unittest.TestCase):
         return Parameters(n, 2**15, secret or SparseTernary(8, 8),
                           error or DiscreteGaussian("3.2"))
 
-    def test_matches_direct_four_attack_calls(self):
+    def test_is_at_most_direct_four_attack_calls(self):
         from sage.all import RealField
 
         primal = str(Path(TABOG_PATH).resolve() / "PrimalHybrid")
@@ -55,8 +57,40 @@ class TabOgTests(unittest.TestCase):
             direct = reference.rot_primal_hybrid(native, poly_degree=256, red_cost_model=RC.MATZOV,
                                                  red_shape_model=Simulator.GSA, **options)
             bits = RealField(128, rnd="RNDD")(direct["rop"]).log2()
-            self.assertEqual(str(attack.security_bits), bits.str(truncate=False))
+            self.assertLessEqual(attack.security_bits, Decimal(bits.str(truncate=False)))
         self.assertEqual(self.backend.configuration, {"shape_model": "GSA"})
+
+    def test_model_matches_tabog_at_a_few_points(self):
+        from rlwe_params.adapters._exact import LN2, Tab, noisy
+        from rlwe_params.adapters.tabog import ATTACKS
+
+        rotated = self.backend._rotated
+        models = dict(red_cost_model=self.backend._malb._reduction,
+                      red_shape_model=self.backend._malb._shape)
+        # Points near the minima, where TabOg's floats are accurate.
+        cells = ((SparseTernary(32, 32), 57, ((2300, 275), (2450, 280))),
+                 (SparseTernary(128, 0), 82, ((950, 350), (1400, 315))))
+        checked = 0
+        for secret, logq, points in cells:
+            native = self.backend._malb._parameters(
+                Parameters(4096, 2**logq, secret, DiscreteGaussian("3.2"))).normalize()
+            for name, options in ATTACKS.items():
+                model = Tab(4096, logq, secret, 3.2, options["babai"], options["mitm"],
+                            options.get("mitm_heuristic"))
+                for zeta, beta in points:
+                    model.bounds(zeta, inf)
+                    bits, point = model.evaluate(zeta, beta, inf)
+                    if noisy(point, 4096):
+                        continue
+                    checked += 1
+                    with self.subTest(secret=secret, attack=name, zeta=zeta, beta=beta):
+                        space, hit = rotated.rot_guessing_set_and_hit_probability(
+                            zeta, native.Xs, point["hw"], 4096)
+                        cost = rotated.RotPrimalHybrid.cost(
+                            beta, native, zeta=zeta, m=native.m + native.n, search_space=space,
+                            hit_probability=hit, poly_degree=4096, **models, **options)
+                        self.assertAlmostEqual(bits / LN2, log2(cost["rop"]), delta=1e-6)
+        self.assertGreaterEqual(checked, 10)
 
     def test_applicability_selection_and_failure(self):
         self.assertTrue(self.backend.supports(self.parameters()))
@@ -67,16 +101,18 @@ class TabOgTests(unittest.TestCase):
                 self.assertFalse(self.backend.supports(parameters))
                 with self.assertRaises(UnsupportedParameters):
                     self.backend.attack(parameters, "primal-without-mitm")
+        # Outside the exact model, with a finite number of samples, TabOg searches itself.
         backend = TabOgEstimator(TABOG_PATH, attacks=("primal-mitm-estimator",))
+        samples = Parameters(256, 2**15, SparseTernary(8, 8), DiscreteGaussian("3.2"), 512)
         with patch.object(backend._rotated, "rot_primal_hybrid", return_value={"rop": 2**127}) as attack:
             self.assertEqual(backend.attacks, ("primal-mitm-estimator",))
-            backend.attack(self.parameters(), "primal-mitm-estimator")
+            backend.attack(samples, "primal-mitm-estimator")
             attack.assert_called_once()
             self.assertEqual(attack.call_args.kwargs["poly_degree"], 256)
             self.assertEqual(attack.call_args.kwargs["mitm_heuristic"], "estimator")
             attack.side_effect = RuntimeError("failed")
             with self.assertRaisesRegex(EstimationError, "primal-mitm-estimator failed"):
-                backend.attack(self.parameters(), "primal-mitm-estimator")
+                backend.attack(samples, "primal-mitm-estimator")
 
     def test_revision_and_imports_follow_the_pinned_dependency(self):
         original = Path(TABOG_PATH).resolve() / "PrimalHybrid"

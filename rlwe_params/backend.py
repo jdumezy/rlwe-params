@@ -21,7 +21,7 @@ class Estimator(Protocol):
     configuration holds every other setting that affects a cost, as JSON.
     cost_model must identify comparable work units. revision identifies the
     code. An estimator may also define runtime, a mapping of runtime components
-    to versions, which can change the last digits of a cost but not the code.
+    to versions, which can change a cost between machines but not the code.
 
     Parallel evaluation calls attack() from several threads. An estimator may
     define cancel() to abandon its running attacks, which then raise.

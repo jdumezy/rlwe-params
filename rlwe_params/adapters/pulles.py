@@ -1,5 +1,6 @@
 """Backend program for the primal Meet-LWE hybrid of ludopulles/lattice-estimator. Runs in Sage."""
 
+from math import log2
 from pathlib import Path
 
 from ..backend import EstimationError, UnsupportedParameters
@@ -61,7 +62,8 @@ class PullesAdapter:
         # and provides its reduction cost and shape models.
         self._malb = MalbAdapter(root, cost_model=cost_model, shape_model=shape_model)
         _exact_support_size(self._malb._module)
-        revision = source_revision({"adapter": Path(__file__)}, {})
+        revision = source_revision({"adapter": Path(__file__),
+                                    "exact": Path(__file__).with_name("_exact.py")}, {})
         self.revision = f"pulles={revision}|estimator={self._malb.revision}"
         self.runtime = self._malb.runtime
         self.cost_model = cost_model
@@ -84,6 +86,53 @@ class PullesAdapter:
             m=self._malb._oo if parameters.samples is None else parameters.samples,
         )
 
+    def _fork(self, native, zeta, beta, hw):
+        """The fork's cost at one point, the body of cost_hw in PrimalMeet.cost."""
+        from sage.all import RR, ceil, log, sqrt
+
+        lp = self._malb._module.lwe_primal_meet
+        p = native.normalize()
+        n = p.n - zeta
+        d = min(max(beta, ceil(sqrt(n * log(p.q) / log(lp.deltaf(beta))))), p.m + n)
+        xi = lp.PrimalUSVP._xi_factor(p.Xs, p.Xe)
+        r = lp.simulator_normalize(self._malb._shape)(d, n, p.q, beta, xi=xi, tau=None, dual=True)
+        sigma = p.Xe.stddev
+        p_adm = RR(lp.mitm_babai_probability(r, sigma, fast=1000))
+        meet = lp.PrimalMeet.cost_meet_lwe(p.Xs.split_balanced(zeta, hw)[0], r, sigma, p_adm)
+        k = p.ringdeg if type(p) is lp.ModuleLWEParameters else 1
+        p_hw = p.Xs.split_probability(zeta, hw)
+        if k > 1:
+            p_hw = 1.0 - (1.0 - p_hw) ** k
+        probability = p_hw * RR(lp.babai_gaussian(r, sigma)) * meet["prob"]
+        bkz = RR(lp.costf(self._malb._reduction, beta, d)["rop"])
+        return (bkz + k * meet["rop"]) * lp.prob_amplify(0.99, probability)
+
+    def _cost(self, parameters, ring):
+        """The fork's cost at the exact minimum of its model, or its own search outside the model.
+
+        For a sparse binary secret the model counts binary representations, which the fork does
+        not do, so the model's value is the result.
+        """
+        from ._exact import EPS_MAX, Meet, covers, minimum, noisy, rounded
+
+        native = self._native(parameters, ring)
+        scope = covers(parameters, self.cost_model, self._malb._shape_name)
+        if scope is None:
+            cost = self._malb._module.LWE.primal_meet(
+                native, red_cost_model=self._malb._reduction, red_shape_model=self._malb._shape)
+            return self._malb._bits(cost["rop"])
+        sigma, binary = scope
+        n, k = parameters.n, parameters.n if ring else 1
+        bits, point = minimum(Meet(n, log2(parameters.q), parameters.secret.h, sigma, binary, k))
+        if point is not None and point["eps"] == EPS_MAX:
+            raise EstimationError("The Meet-LWE epsilon reached its scan limit.")
+        if point is None or binary or noisy(point, k):
+            return rounded(bits)
+        rop = self._fork(native, point["zeta"], point["beta"], point["hw"])
+        if not abs(log2(rop) - bits) <= 1e-6:
+            raise EstimationError(f"The fork gives {log2(rop)} bits at {point}, the model {bits}.")
+        return self._malb._bits(rop)
+
     def supports(self, parameters: Parameters) -> bool:
         if not self._malb.supports(parameters):
             return False
@@ -104,11 +153,7 @@ class PullesAdapter:
         if name not in self.attacks:
             raise ValueError(f"Attack {name!r} is not selected.")
         try:
-            cost = self._malb._module.LWE.primal_meet(
-                self._native(parameters, ATTACKS[name]),
-                red_cost_model=self._malb._reduction, red_shape_model=self._malb._shape,
-            )
-            return AttackEstimate(name, self._malb._bits(cost["rop"]))
+            return AttackEstimate(name, self._cost(parameters, ATTACKS[name]))
         except Exception as exc:
             raise EstimationError(f"Primal Meet-LWE attack {name} failed: {exc}") from exc
 

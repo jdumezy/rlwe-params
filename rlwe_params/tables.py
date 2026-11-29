@@ -177,8 +177,7 @@ def _markdown(settings, records, log_ns, labels, target):
             ("ternary", "`ternary`: uniform on {-1, 0, 1}."),
             ("binary", "`binary`: uniform on {0, 1}."),
             ("gaussian", f"`gaussian`: discrete Gaussian with `sigma = {settings['sigma']}`, like the error."),
-            ("sparse ternary", "Sparse ternary: `h` coefficients in {-1, 1}, `h // 2` of them equal to 1, "
-                               "the rest 0."),
+            ("sparse ternary", "Sparse ternary: `h` coefficients in {-1, 1} with random signs, the rest 0."),
             ("sparse binary", "Sparse binary: `h` coefficients equal to 1, the rest 0."),
         ) if kind in kinds),
         f"- Profile `{profile['name']}`: cost model {profile['cost_model']}, "
