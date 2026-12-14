@@ -4,7 +4,8 @@ USER root
 RUN apt-get update \
     && apt-get install -y --no-install-recommends git ca-certificates \
     && rm -rf /var/lib/apt/lists/* \
-    && mkdir /work && chown sage:sage /work
+    && mkdir -p /work /home/sage/rlwe-params \
+    && chown sage:sage /work /home/sage/rlwe-params
 
 USER sage
 WORKDIR /home/sage/rlwe-params
