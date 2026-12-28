@@ -112,7 +112,7 @@ class RuntimeIntegrationTests(unittest.TestCase):
             cache = Path(directory) / "estimates.sqlite3"
             result = estimate(parameters, cache=cache)
             self.assertTrue(result.complete)
-            self.assertEqual([len(e.attacks) for e in result.estimates], [7, 4])
+            self.assertEqual([len(e.attacks) for e in result.estimates], [7, 4, 2])
             self.assertEqual(result, estimate(parameters, cache=False, jobs=1))
             workers = list(pool(backend_command("malb")).idle)
             self.assertGreater(len(workers), 1)
